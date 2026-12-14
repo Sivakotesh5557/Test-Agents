@@ -1,0 +1,4 @@
+- generic [ref=f2e2]:
+  - region "Notifications Alt+T"
+  - status "Loading" [ref=f2e4]:
+    - progressbar [ref=f2e5]

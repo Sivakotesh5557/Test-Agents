@@ -1,0 +1,63 @@
+- generic [ref=e2]:
+  - region "Notifications Alt+T":
+    - alert [ref=e39] [cursor=pointer]:
+      - text: Login Successful
+      - button "close" [ref=e43]
+      - progressbar "notification timer" [ref=e48]
+  - generic [ref=e49]:
+    - generic [ref=e50]:
+      - img "InfestSnapNavbarLogo" [ref=e52]
+      - heading "Dashboard" [level=1] [ref=e53]
+      - generic [ref=e54]:
+        - button "Toggle user menu" [ref=e55] [cursor=pointer]
+        - button "Niruthi Super User" [ref=e56] [cursor=pointer]
+        - button "Toggle user menu" [ref=e57] [cursor=pointer]
+    - generic [ref=e58]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - link [ref=e63] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e64]:
+              - img "Dashboard" [ref=e66]
+              - paragraph [ref=e67]: Dashboard
+          - link [ref=e69] [cursor=pointer]:
+            - /url: /manage-clients
+            - generic [ref=e70]:
+              - img "Clients" [ref=e72]
+              - paragraph [ref=e73]: Clients
+          - link [ref=e75] [cursor=pointer]:
+            - /url: /manage-projects
+            - generic [ref=e76]:
+              - img "Projects" [ref=e78]
+              - paragraph [ref=e79]: Projects
+          - generic [ref=e81] [cursor=pointer]:
+            - img "Users" [ref=e83]
+            - paragraph [ref=e84]: Users
+          - generic [ref=e86] [cursor=pointer]:
+            - img "Farms" [ref=e88]
+            - paragraph [ref=e89]: Farms
+          - generic [ref=e91] [cursor=pointer]:
+            - img "Map View" [ref=e93]
+            - paragraph [ref=e94]: Map View
+          - link [ref=e96] [cursor=pointer]:
+            - /url: /crops
+            - generic [ref=e97]:
+              - img "Crops" [ref=e99]
+              - paragraph [ref=e100]: Crops
+          - link [ref=e102] [cursor=pointer]:
+            - /url: /infestation
+            - generic [ref=e103]:
+              - img "Infestations" [ref=e105]
+              - paragraph [ref=e106]: Infestations
+          - generic [ref=e108] [cursor=pointer]:
+            - img "Master Data" [ref=e110]
+            - paragraph [ref=e111]: Master Data
+          - link [ref=e113] [cursor=pointer]:
+            - /url: /configurations
+            - generic [ref=e114]:
+              - img "Configuration" [ref=e116]
+              - paragraph [ref=e117]: Configuration
+        - button "Collapse sidebar" [ref=e118] [cursor=pointer]:
+          - generic [ref=e122]: Collapse
+      - main [ref=e123]:
+        - generic [ref=e124]: Loading…

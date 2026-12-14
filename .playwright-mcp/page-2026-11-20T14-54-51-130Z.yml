@@ -1,0 +1,154 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e3]:
+    - generic [ref=f3e8]:
+      - heading [level=1] [ref=f3e497]: Infestation Level Details
+      - generic [ref=f3e12]:
+        - button [ref=f3e498] [cursor=pointer]
+        - button [ref=f3e499] [cursor=pointer]: Niruthi Super User
+        - button [ref=f3e500] [cursor=pointer]
+    - generic [ref=f3e16]:
+      - generic [ref=f3e18]:
+        - generic [ref=f3e19]:
+          - link [ref=f3e501] [cursor=pointer]:
+            - /url: /
+            - paragraph [ref=f3e25]: Dashboard
+          - link [ref=f3e503] [cursor=pointer]:
+            - /url: /manage-clients
+            - paragraph [ref=f3e31]: Clients
+          - link [ref=f3e505] [cursor=pointer]:
+            - /url: /manage-projects
+            - paragraph [ref=f3e37]: Projects
+          - paragraph [ref=f3e42] [cursor=pointer]: Users
+          - paragraph [ref=f3e47] [cursor=pointer]: Farms
+          - paragraph [ref=f3e52] [cursor=pointer]: Map View
+          - link [ref=f3e510] [cursor=pointer]:
+            - /url: /crops
+            - paragraph [ref=f3e58]: Crops
+          - link [ref=f3e512] [cursor=pointer]:
+            - /url: /infestation
+            - paragraph [ref=f3e64]: Infestations
+          - paragraph [ref=f3e69] [cursor=pointer]: Master Data
+          - link [ref=f3e515] [cursor=pointer]:
+            - /url: /configurations
+            - paragraph [ref=f3e75]: Configuration
+        - button [ref=f3e517] [cursor=pointer]:
+          - generic [ref=f3e80]: Collapse
+      - main [ref=f3e81]:
+        - generic [ref=f3e406]:
+          - button [ref=f3e518] [cursor=pointer]
+          - generic [ref=f3e410]:
+            - generic [ref=f3e411]:
+              - generic [ref=f3e412]:
+                - strong [ref=f3e413]: "Infestation Name:"
+                - text: Alternaria Leaf Spot
+              - generic [ref=f3e414]:
+                - strong [ref=f3e415]: "Crop:"
+                - text: Apple
+            - button [ref=f3e519] [cursor=pointer]: Add Recommendation
+          - table [ref=f3e422]:
+            - rowgroup [ref=f3e423]:
+              - row [ref=f3e520]:
+                - columnheader [ref=f3e521]: S.No.
+                - columnheader [ref=f3e522]: Level
+                - columnheader [ref=f3e523]: Recommendation
+                - columnheader [ref=f3e524]: DAP
+                - columnheader [ref=f3e525]: Image
+                - columnheader [ref=f3e526]: Actions
+            - rowgroup [ref=f3e431]:
+              - row [ref=f3e527]:
+                - cell [ref=f3e528]: "1"
+                - cell [ref=f3e529]: low
+                - cell [ref=f3e530]:
+                  - paragraph [ref=f3e437]: Use resistant cultivars (where available). Ensure good air circulation by pruning. Avoid excessive nitrogen. Sanitize orchard floor of fallen leaves and debris. Prune crowded canopy regularly. Spray Trichoderma harzianum or Bacillus subtilis @ 2-3 ml/litre water (1.5-2 L/acre) bi-weekly Copper oxychloride 50% WP @ 2.5 g/litre (5 kg/acre), especially pre-monsoon.
+                - cell [ref=f3e531]: "365"
+                - cell [ref=f3e532]:
+                  - generic [ref=f3e440]:
+                    - button [ref=f3e533] [cursor=pointer]
+                    - button [ref=f3e535] [cursor=pointer]
+                - cell [ref=f3e536]:
+                  - generic [ref=f3e448]:
+                    - link [ref=f3e537] [cursor=pointer]:
+                      - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=edit&level=1163
+                    - link [ref=f3e539] [cursor=pointer]:
+                      - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=translate&level=1163
+              - row [ref=f3e540]:
+                - cell [ref=f3e541]: "2"
+                - cell [ref=f3e542]: moderate
+                - cell [ref=f3e543]:
+                  - generic [ref=f3e458]: Ensure good drainage and reduce shade. Improve spacing in dense orchards. Remove and destroy infected leaves and twigs. Use Pseudomonas fluorescens @ 2 ml/litre (1.5-2 L/acre) every 10-15 days. Mancozeb 75% WP @ 2 g/litre (4-5 kg/acre)- Azoxystrobin 11% + Tebuconazole 18.3% SC @ 0.8 ml/litre (300 ml/acre).
+                - cell [ref=f3e544]: "365"
+                - cell [ref=f3e545]:
+                  - generic [ref=f3e461]:
+                    - button [ref=f3e546] [cursor=pointer]
+                    - button [ref=f3e548] [cursor=pointer]
+                - cell [ref=f3e549]:
+                  - generic [ref=f3e469]:
+                    - link [ref=f3e550] [cursor=pointer]:
+                      - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=edit&level=1164
+                    - link [ref=f3e552] [cursor=pointer]:
+                      - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=translate&level=1164
+              - row [ref=f3e553]:
+                - cell [ref=f3e554]: "3"
+                - cell [ref=f3e555]: high
+                - cell [ref=f3e556]:
+                  - generic [ref=f3e479]: Reduce overhead irrigation and moisture on foliage. Apply balanced nutrients. Aggressive removal of infected material in and around orchard. Ampelomyces quisqualis @ 1.5-2 L/acre, under high humidity (dusk/dawn spraying preferred). Propiconazole 25% EC @ 1 ml/litre (400 ml/acre)- Difenoconazole 25% EC @ 0.5 ml/litre (200 ml/acre), repeat in 10-12 days.
+                - cell [ref=f3e557]: "365"
+                - cell [ref=f3e558]:
+                  - generic [ref=f3e482]:
+                    - button [ref=f3e559] [cursor=pointer]
+                    - button [ref=f3e561] [cursor=pointer]
+                - cell [ref=f3e562]:
+                  - generic [ref=f3e490]:
+                    - link [ref=f3e563] [cursor=pointer]:
+                      - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=edit&level=1165
+                    - link [ref=f3e565] [cursor=pointer]:
+                      - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=translate&level=1165
+  - dialog "Add Infestation Recommendation close" [active] [ref=f3e568]:
+    - heading [level=2] [ref=f3e569]:
+      - text: Add Infestation Recommendation
+      - button "close" [ref=f3e570] [cursor=pointer]
+    - generic [ref=f3e574]:
+      - generic [ref=f3e575]:
+        - generic [ref=f3e576]:
+          - text: Severity / Level
+          - generic [aria-hidden] [ref=f3e577]: "*"
+        - generic [ref=f3e579]:
+          - combobox "Low" [ref=f3e580] [cursor=pointer]
+          - textbox [aria-hidden]: low
+          - group [aria-hidden]
+      - generic [ref=f3e581]:
+        - generic [ref=f3e582]: DAP (Days After Pruning)
+        - generic [ref=f3e583]:
+          - generic [ref=f3e584]:
+            - spinbutton "DAP (Days After Pruning)" [ref=f3e585]
+            - group [aria-hidden]
+          - paragraph [ref=f3e586]: DAP from 0 to 365. Empty means 365
+      - generic [ref=f3e587]:
+        - generic [ref=f3e588]:
+          - text: Recommendation
+          - generic [aria-hidden] [ref=f3e589]: "*"
+        - generic [ref=f3e591]:
+          - generic [ref=f3e592]:
+            - generic [ref=f3e594]:
+              - button "Normal" [ref=f3e595] [cursor=pointer]
+              - text: Heading 1 Heading 2 Heading 3 Normal
+            - generic [ref=f3e599]:
+              - button [ref=f3e600] [cursor=pointer]
+              - button [ref=f3e604] [cursor=pointer]
+              - button [ref=f3e607] [cursor=pointer]
+              - button [ref=f3e611] [cursor=pointer]
+            - generic [ref=f3e616]:
+              - button [ref=f3e617] [cursor=pointer]
+              - button [ref=f3e622] [cursor=pointer]
+            - button [ref=f3e625] [cursor=pointer]
+          - generic [ref=f3e631]:
+            - generic [ref=f3e632]:
+              - text: Write the recommendation...
+              - paragraph [ref=f3e633]
+            - text: "Visit URL: EditRemove"
+      - generic [ref=f3e634]:
+        - generic [ref=f3e635]: Image
+        - button "Upload image" [ref=f3e637] [cursor=pointer]
+    - generic [ref=f3e641]:
+      - button "Cancel" [ref=f3e642] [cursor=pointer]
+      - button "Save" [ref=f3e643] [cursor=pointer]

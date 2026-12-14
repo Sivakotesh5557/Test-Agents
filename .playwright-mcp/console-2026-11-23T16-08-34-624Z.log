@@ -1,0 +1,3 @@
+[     661ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://infsnap.niruthiapptesting.com/sign-in:0
+[   13485ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://infsnewapi.niruthiapptesting.com/users/login:0
+[   13492ms] [ERROR] Login error: {status: 401, data: Object} @ https://infsnap.niruthiapptesting.com/assets/SignIn-B8nenDUp.js:0

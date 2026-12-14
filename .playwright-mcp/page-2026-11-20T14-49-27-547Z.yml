@@ -1,0 +1,208 @@
+- generic [ref=e1]:
+  - generic [ref=e49]:
+    - generic [ref=e50]:
+      - heading [level=1] [ref=e967]: Project Management
+      - generic [ref=e54]:
+        - button [ref=e968] [cursor=pointer]
+        - button [ref=e969] [cursor=pointer]: Niruthi Super User
+        - button [ref=e970] [cursor=pointer]
+    - generic [ref=e58]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - link [ref=e971] [cursor=pointer]:
+            - /url: /
+            - paragraph [ref=e67]: Dashboard
+          - link [ref=e973] [cursor=pointer]:
+            - /url: /manage-clients
+            - paragraph [ref=e73]: Clients
+          - link [ref=e975] [cursor=pointer]:
+            - /url: /manage-projects
+            - paragraph [ref=e79]: Projects
+          - paragraph [ref=e84] [cursor=pointer]: Users
+          - paragraph [ref=e89] [cursor=pointer]: Farms
+          - paragraph [ref=e94] [cursor=pointer]: Map View
+          - link [ref=e980] [cursor=pointer]:
+            - /url: /crops
+            - paragraph [ref=e100]: Crops
+          - link [ref=e982] [cursor=pointer]:
+            - /url: /infestation
+            - paragraph [ref=e106]: Infestations
+          - paragraph [ref=e111] [cursor=pointer]: Master Data
+          - link [ref=e985] [cursor=pointer]:
+            - /url: /configurations
+            - paragraph [ref=e117]: Configuration
+        - button [ref=e987] [cursor=pointer]:
+          - generic [ref=e122]: Collapse
+      - main [ref=e123]:
+        - generic [ref=e839]:
+          - generic [ref=e841]:
+            - generic [ref=e843]:
+              - generic [ref=e844]: Client
+              - generic [ref=e845]:
+                - combobox [ref=e988] [cursor=pointer]: All Clients
+                - textbox [aria-hidden]
+                - group [aria-hidden]:
+                  - generic: Client
+            - textbox [ref=e989]:
+              - /placeholder: Search by Project Name...
+          - generic [ref=e851]:
+            - generic [ref=e852]:
+              - generic [ref=e853]:
+                - heading [level=3] [ref=e990]: Niruthi_DRF_General
+                - paragraph [ref=e858]: Active
+              - generic [ref=e859]:
+                - paragraph [ref=e860]: Unique ID:project_007
+                - paragraph [ref=e861]:
+                  - generic [ref=e862]: "States:"
+                  - text: Andhra Pradesh (1)
+                - paragraph [ref=e863]:
+                  - generic [ref=e864]: "Crops:"
+                  - text: Maize (2), Mustard, Paddy (22)
+                - paragraph [ref=e865]: Created Date:30/07/2026
+              - button [ref=e991] [cursor=pointer]: View
+            - generic [ref=e868]:
+              - generic [ref=e869]:
+                - heading [level=3] [ref=e992]: DRF_General
+                - paragraph [ref=e874]: Active
+              - generic [ref=e875]:
+                - paragraph [ref=e876]: Unique ID:project_006
+                - paragraph [ref=e877]:
+                  - generic [ref=e878]: "States:"
+                  - text: Andhra Pradesh (2), Maharashtra (1)
+                - paragraph [ref=e879]:
+                  - generic [ref=e880]: "Crops:"
+                  - text: Maize (2), Paddy (22), Potato
+                - paragraph [ref=e881]: Created Date:06/07/2026
+              - button [ref=e993] [cursor=pointer]: View
+            - generic [ref=e884]:
+              - generic [ref=e885]:
+                - heading [level=3] [ref=e994]: NSL_General
+                - paragraph [ref=e890]: Active
+              - generic [ref=e891]:
+                - paragraph [ref=e892]: Unique ID:project_005
+                - paragraph [ref=e893]:
+                  - generic [ref=e894]: "States:"
+                  - text: Andhra Pradesh, Assam, Bihar, Chhatisgarh, Gujarat, Haryana, Himachal Pradesh, Jammu And Kashmir, Jharkhand, Karnataka, Madhya Pradesh, Maharashtra, Odisha, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana (1), Uttarakhand, Uttarpradesh, West Bengal
+                - paragraph [ref=e895]:
+                  - generic [ref=e896]: "Crops:"
+                  - text: Apple, Cotton, Groundnut, Maize (2), Paddy (22), Soybean
+                - paragraph [ref=e897]: Crop Variety is disabled in the client configuration, so the configured varieties are not shown to the client.
+                - paragraph [ref=e898]: Created Date:11/06/2026
+              - button [ref=e995] [cursor=pointer]: View
+            - generic [ref=e901]:
+              - generic [ref=e902]:
+                - heading [level=3] [ref=e996]: Niruthi_General
+                - paragraph [ref=e907]: Active
+              - generic [ref=e908]:
+                - paragraph [ref=e909]: Unique ID:project_004
+                - paragraph [ref=e910]:
+                  - generic [ref=e911]: "States:"
+                  - text: Andaman & Nicobar (3), Andhra Pradesh (13), Assam (33), Bihar (38), Chandigarh (1), Chhatisgarh (28), Dadra & Nagar Haveli & Daman & Diu (3), Delhi (11), Goa (2), Gujarat (34), Haryana (22), Himachal Pradesh (12), Jammu And Kashmir (22), Jharkhand (24), Karnataka (30), Kerala (14), Ladakh (2), Lakshadweep (1), Madhya Pradesh (52), Maharashtra (37), Manipur (15), Mizoram (8), Odisha (30), Puducherry (3), Punjab (22), Rajasthan (34), Sikkim (4), Tamil Nadu (37), Telangana (33), Tripura (8), Uttarakhand (13), Uttarpradesh (75), West Bengal (24)
+                - paragraph [ref=e912]:
+                  - generic [ref=e913]: "Crops:"
+                  - text: Apple, Black gram, Chick Pea, Chilli, Cotton, Grape (14), Green gram, Groundnut, Maize (2), Mustard, Paddy (22), Potato, Soybean, Tomato, Wheat
+                - paragraph [ref=e914]: Created Date:02/03/2026
+              - button [ref=e997] [cursor=pointer]: View
+            - generic [ref=e917]:
+              - generic [ref=e918]:
+                - heading [level=3] [ref=e998]: Niruthi_Mitsui_General
+                - paragraph [ref=e923]: Active
+              - generic [ref=e924]:
+                - paragraph [ref=e925]: Unique ID:project_003
+                - paragraph [ref=e926]:
+                  - generic [ref=e927]: "States:"
+                  - text: Maharashtra (2)
+                - paragraph [ref=e928]:
+                  - generic [ref=e929]: "Crops:"
+                  - text: Grape (14)
+                - paragraph [ref=e930]: Created Date:02/12/2025
+              - button [ref=e999] [cursor=pointer]: View
+            - generic [ref=e933]:
+              - generic [ref=e934]:
+                - heading [level=3] [ref=e1000]: Bajaj Fans1
+                - paragraph [ref=e939]: Active
+              - generic [ref=e940]:
+                - paragraph [ref=e941]: Unique ID:project_002
+                - paragraph [ref=e942]:
+                  - generic [ref=e943]: "States:"
+                  - text: Andhra Pradesh (13)
+                - paragraph [ref=e944]:
+                  - generic [ref=e945]: "Crops:"
+                  - text: Cotton, Paddy (22), Soybean
+                - paragraph [ref=e946]: Crop Variety is disabled in the client configuration, so the configured varieties are not shown to the client.
+                - paragraph [ref=e947]: Created Date:04/11/2025
+              - button [ref=e1001] [cursor=pointer]: View
+            - generic [ref=e950]:
+              - generic [ref=e951]:
+                - heading [level=3] [ref=e1002]: Grape_Management
+                - paragraph [ref=e956]: Active
+              - generic [ref=e957]:
+                - paragraph [ref=e958]: Unique ID:project_001
+                - paragraph [ref=e959]:
+                  - generic [ref=e960]: "States:"
+                  - text: Maharashtra (2)
+                - paragraph [ref=e961]:
+                  - generic [ref=e962]: "Crops:"
+                  - text: Grape (14)
+                - paragraph [ref=e963]: Created Date:24/09/2025
+              - button [ref=e1003] [cursor=pointer]: View
+  - generic [aria-hidden] [ref=e361]: "2"
+  - dialog "Niruthi_DRF_General Active close" [active] [ref=e1006]:
+    - heading [level=2] [ref=e1007]:
+      - heading "Niruthi_DRF_General" [level=6] [ref=e1008]
+      - paragraph [ref=e1011]: Active
+      - button "close" [ref=e1012] [cursor=pointer]
+    - generic [ref=e1016]:
+      - generic [ref=e1017]:
+        - paragraph [ref=e1018]: Client
+        - paragraph [ref=e1019]: Niruthi
+      - generic [ref=e1020]:
+        - paragraph [ref=e1021]: States & Districts
+        - generic [ref=e1024]:
+          - generic [ref=e1025]:
+            - heading "Andhra Pradesh" [level=6] [ref=e1026]
+            - generic [ref=e1027]: 1 district
+          - generic [ref=e1028]: Srikakulam
+      - generic [ref=e1031]:
+        - paragraph [ref=e1032]: Crops & Varieties
+        - generic [ref=e1034]:
+          - generic [ref=e1035]: Mustard
+          - separator [ref=e1038]
+          - generic [ref=e1039]:
+            - generic [ref=e1040]:
+              - heading "Maize" [level=6] [ref=e1041]
+              - generic [ref=e1042]: 2 varieties
+            - generic [ref=e1043]:
+              - generic [ref=e1044]: DKC 9133
+              - generic [ref=e1046]: DKC 9217
+          - separator [ref=e1048]
+          - generic [ref=e1049]:
+            - generic [ref=e1050]:
+              - heading "Paddy" [level=6] [ref=e1051]
+              - generic [ref=e1052]: 22 varieties
+            - generic [ref=e1053]:
+              - generic [ref=e1054]: Bharani
+              - generic [ref=e1056]: BPT 2270
+              - generic [ref=e1058]: BPT 5204 (Samba Mahsuri)
+              - generic [ref=e1060]: Chandra
+              - generic [ref=e1062]: CR 1009
+              - generic [ref=e1064]: IR 64
+              - generic [ref=e1066]: Jaya
+              - generic [ref=e1068]: MTU 1001
+              - generic [ref=e1070]: MTU 1010
+              - generic [ref=e1072]: MTU 1061 (Indra)
+              - generic [ref=e1074]: MTU 1075 (Pushyami)
+              - generic [ref=e1076]: MTU 1121 (Sri Druthi)
+              - generic [ref=e1078]: MTU 1156
+              - generic [ref=e1080]: MTU 1282
+              - generic [ref=e1082]: MTU 3626
+              - generic [ref=e1084]: MTU 7029
+              - generic [ref=e1086]: MTU 7029 (Swarna)
+              - generic [ref=e1088]: RGL 11414
+              - generic [ref=e1090]: RGL 1880
+              - generic [ref=e1092]: RGL 2537
+              - generic [ref=e1094]: Swarna
+              - generic [ref=e1096]: Tarangini
+      - generic [ref=e1098]:
+        - paragraph [ref=e1099]: Created Date
+        - paragraph [ref=e1100]: 30/07/2026

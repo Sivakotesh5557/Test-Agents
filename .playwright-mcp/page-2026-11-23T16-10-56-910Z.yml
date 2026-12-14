@@ -1,0 +1,106 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - region "Notifications Alt+T"
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - img "InfestSnapNavbarLogo" [ref=e1172]
+        - heading "Infestation Symptoms" [level=1] [ref=e2009]
+        - generic [ref=e27]:
+          - button "Toggle user menu" [ref=e1174] [cursor=pointer]
+          - button "Niruthi Super User" [ref=e1175] [cursor=pointer]
+          - button "Toggle user menu" [ref=e1176] [cursor=pointer]
+      - generic [ref=e31]:
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - link [ref=e1177] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e37]:
+                - img "Dashboard" [ref=e1178]
+                - paragraph [ref=e40]: Dashboard
+            - link [ref=e1179] [cursor=pointer]:
+              - /url: /manage-clients
+              - generic [ref=e43]:
+                - img "Clients" [ref=e1180]
+                - paragraph [ref=e46]: Clients
+            - link [ref=e1181] [cursor=pointer]:
+              - /url: /manage-projects
+              - generic [ref=e49]:
+                - img "Projects" [ref=e1182]
+                - paragraph [ref=e52]: Projects
+            - generic [ref=e54] [cursor=pointer]:
+              - img "Users" [ref=e1183]
+              - paragraph [ref=e57]: Users
+            - generic [ref=e59] [cursor=pointer]:
+              - img "Farms" [ref=e1184]
+              - paragraph [ref=e62]: Farms
+            - generic [ref=e64] [cursor=pointer]:
+              - img "Map View" [ref=e1185]
+              - paragraph [ref=e67]: Map View
+            - link [ref=e1186] [cursor=pointer]:
+              - /url: /crops
+              - generic [ref=e70]:
+                - img "Crops" [ref=e1187]
+                - paragraph [ref=e73]: Crops
+            - link [ref=e1188] [cursor=pointer]:
+              - /url: /infestation
+              - generic [ref=e76]:
+                - img "Infestations" [ref=e1189]
+                - paragraph [ref=e79]: Infestations
+            - generic [ref=e81] [cursor=pointer]:
+              - img "Master Data" [ref=e1190]
+              - paragraph [ref=e84]: Master Data
+            - link [ref=e1191] [cursor=pointer]:
+              - /url: /configurations
+              - generic [ref=e87]:
+                - img "Configuration" [ref=e1192]
+                - paragraph [ref=e90]: Configuration
+          - button "Collapse sidebar" [ref=e1193] [cursor=pointer]:
+            - generic [ref=e95]: Collapse
+        - main [ref=e96]:
+          - generic [ref=e2010]:
+            - button "Back" [ref=e2012] [cursor=pointer]
+            - generic [ref=e2015]:
+              - generic [ref=e2016]:
+                - generic [ref=e2017]:
+                  - strong [ref=e2018]: "Infestation Name:"
+                  - text: Alternaria Leaf Spot
+                - generic [ref=e2019]:
+                  - strong [ref=e2020]: "Crop:"
+                  - text: Apple
+              - button "Add Symptom" [ref=e2021] [cursor=pointer]
+            - table [ref=e2023]:
+              - rowgroup [ref=e2024]:
+                - row [ref=e2025]:
+                  - columnheader "S.No." [ref=e2026]
+                  - columnheader "Symptom Description" [ref=e2027]
+                  - columnheader "DAP" [ref=e2028]
+                  - columnheader "Actions" [ref=e2029]
+              - rowgroup [ref=e2030]:
+                - row [ref=e2031]:
+                  - cell "1" [ref=e2032]
+                  - 'cell "High- Widespread, affecting most of the tree canopy. Leaf symptoms: Heavy spotting and blotching. Extensive yellowing and premature defoliation. Severe leaf drop reduces tree vigor. Fruit symptoms: Numerous black spots or blotches on fruit surface, possibly sunken or scabby. Fruits may crack or rot in humid conditions. Tree health: Stressed tree with significantly reduced vigor. Yield impact: Major downgrade in fruit quality, potential yield loss, and increased vulnerability to sunburn and secondary pathogens." [ref=e2033]'
+                  - cell "365" [ref=e2034]
+                  - cell [ref=e2035]:
+                    - generic [ref=e2036]:
+                      - button "Modify" [ref=e2037] [cursor=pointer]:
+                        - img "Edit" [ref=e2038]
+                      - button "Translations" [ref=e2039] [cursor=pointer]
+                - row [ref=e2042]:
+                  - cell "2" [ref=e2043]
+                  - 'cell "Moderate- Numerous spots on mid- and lower-canopy leaves. Some leaf yellowing and premature drop. Lesions may merge, creating larger blotchy areas. Fruit symptoms: Minor blemishes — tiny dark spots or specks, especially on sun-exposed fruit. Tree health: Some reduction in leaf area and photosynthesis. Yield impact: Slight reduction in fruit quality or market grade." [ref=e2044]'
+                  - cell "365" [ref=e2045]
+                  - cell [ref=e2046]:
+                    - generic [ref=e2047]:
+                      - button "Modify" [ref=e2048] [cursor=pointer]:
+                        - img "Edit" [ref=e2049]
+                      - button "Translations" [ref=e2050] [cursor=pointer]
+                - row [ref=e2053]:
+                  - cell "3" [ref=e2054]
+                  - 'cell "Low- A few small, circular to irregular brown or black spots, often with yellow halos. Spots are typically dry and slightly sunken. Fruit symptoms: Rare or absent at this stage." [ref=e2055]'
+                  - cell "365" [ref=e2056]
+                  - cell [ref=e2057]:
+                    - generic [ref=e2058]:
+                      - button "Modify" [ref=e2059] [cursor=pointer]:
+                        - img "Edit" [ref=e2060]
+                      - button "Translations" [ref=e2061] [cursor=pointer]
+  - generic [aria-hidden] [ref=e333]: "2"

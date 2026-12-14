@@ -1,0 +1,169 @@
+- generic [ref=f1e2]:
+  - region "Notifications Alt+T"
+  - generic [ref=f1e3]:
+    - generic [ref=f1e8]:
+      - img "InfestSnapNavbarLogo" [ref=f1e345]
+      - heading "Project Management" [level=1] [ref=f1e346]
+      - generic [ref=f1e12]:
+        - button "Toggle user menu" [ref=f1e347] [cursor=pointer]
+        - button "Niruthi Super User" [ref=f1e348] [cursor=pointer]
+        - button "Toggle user menu" [ref=f1e349] [cursor=pointer]
+    - generic [ref=f1e16]:
+      - generic [ref=f1e18]:
+        - generic [ref=f1e19]:
+          - link [ref=f1e350] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f1e22]:
+              - img "Dashboard" [ref=f1e351]
+              - paragraph [ref=f1e25]: Dashboard
+          - link [ref=f1e352] [cursor=pointer]:
+            - /url: /manage-clients
+            - generic [ref=f1e28]:
+              - img "Clients" [ref=f1e353]
+              - paragraph [ref=f1e31]: Clients
+          - link [ref=f1e354] [cursor=pointer]:
+            - /url: /manage-projects
+            - generic [ref=f1e34]:
+              - img "Projects" [ref=f1e355]
+              - paragraph [ref=f1e37]: Projects
+          - generic [ref=f1e39] [cursor=pointer]:
+            - img "Users" [ref=f1e356]
+            - paragraph [ref=f1e42]: Users
+          - generic [ref=f1e44] [cursor=pointer]:
+            - img "Farms" [ref=f1e357]
+            - paragraph [ref=f1e47]: Farms
+          - generic [ref=f1e49] [cursor=pointer]:
+            - img "Map View" [ref=f1e358]
+            - paragraph [ref=f1e52]: Map View
+          - link [ref=f1e359] [cursor=pointer]:
+            - /url: /crops
+            - generic [ref=f1e55]:
+              - img "Crops" [ref=f1e360]
+              - paragraph [ref=f1e58]: Crops
+          - link [ref=f1e361] [cursor=pointer]:
+            - /url: /infestation
+            - generic [ref=f1e61]:
+              - img "Infestations" [ref=f1e362]
+              - paragraph [ref=f1e64]: Infestations
+          - generic [ref=f1e66] [cursor=pointer]:
+            - img "Master Data" [ref=f1e363]
+            - paragraph [ref=f1e69]: Master Data
+          - link [ref=f1e364] [cursor=pointer]:
+            - /url: /configurations
+            - generic [ref=f1e72]:
+              - img "Configuration" [ref=f1e365]
+              - paragraph [ref=f1e75]: Configuration
+        - button "Collapse sidebar" [ref=f1e366] [cursor=pointer]:
+          - generic [ref=f1e80]: Collapse
+      - main [ref=f1e81]:
+        - generic [ref=f1e83]:
+          - generic [ref=f1e85]:
+            - generic [ref=f1e87]:
+              - generic [ref=f1e88]: Client
+              - generic [ref=f1e89]:
+                - combobox "Client All Clients" [ref=f1e367] [cursor=pointer]: All Clients
+                - textbox [aria-hidden]
+                - group [aria-hidden]:
+                  - generic: Client
+            - textbox "Search by Project Name..." [ref=f1e368]
+          - generic [ref=f1e95]:
+            - generic [ref=f1e96]:
+              - generic [ref=f1e97]:
+                - heading "Niruthi_DRF_General" [level=3] [ref=f1e369]
+                - paragraph [ref=f1e102]: Active
+              - generic [ref=f1e103]:
+                - paragraph [ref=f1e104]: Unique ID:project_007
+                - paragraph [ref=f1e105]:
+                  - generic [ref=f1e106]: "States:"
+                  - text: Andhra Pradesh (1)
+                - paragraph [ref=f1e107]:
+                  - generic [ref=f1e108]: "Crops:"
+                  - text: Maize (2), Mustard, Paddy (22)
+                - paragraph [ref=f1e109]: Created Date:30/07/2026
+              - button "View" [active] [ref=f1e370] [cursor=pointer]
+            - generic [ref=f1e112]:
+              - generic [ref=f1e113]:
+                - heading "DRF_General" [level=3] [ref=f1e371]
+                - paragraph [ref=f1e118]: Active
+              - generic [ref=f1e119]:
+                - paragraph [ref=f1e120]: Unique ID:project_006
+                - paragraph [ref=f1e121]:
+                  - generic [ref=f1e122]: "States:"
+                  - text: Andhra Pradesh (2), Maharashtra (1)
+                - paragraph [ref=f1e123]:
+                  - generic [ref=f1e124]: "Crops:"
+                  - text: Maize (2), Paddy (22), Potato
+                - paragraph [ref=f1e125]: Created Date:06/07/2026
+              - button "View" [ref=f1e372] [cursor=pointer]
+            - generic [ref=f1e128]:
+              - generic [ref=f1e129]:
+                - heading "NSL_General" [level=3] [ref=f1e373]
+                - paragraph [ref=f1e134]: Active
+              - generic [ref=f1e135]:
+                - paragraph [ref=f1e136]: Unique ID:project_005
+                - paragraph [ref=f1e137]:
+                  - generic [ref=f1e138]: "States:"
+                  - text: Andhra Pradesh, Assam, Bihar, Chhatisgarh, Gujarat, Haryana, Himachal Pradesh, Jammu And Kashmir, Jharkhand, Karnataka, Madhya Pradesh, Maharashtra, Odisha, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana (1), Uttarakhand, Uttarpradesh, West Bengal
+                - paragraph [ref=f1e139]:
+                  - generic [ref=f1e140]: "Crops:"
+                  - text: Apple, Cotton, Groundnut, Maize (2), Paddy (22), Soybean
+                - paragraph [ref=f1e141]: Crop Variety is disabled in the client configuration, so the configured varieties are not shown to the client.
+                - paragraph [ref=f1e142]: Created Date:11/06/2026
+              - button "View" [ref=f1e374] [cursor=pointer]
+            - generic [ref=f1e145]:
+              - generic [ref=f1e146]:
+                - heading "Niruthi_General" [level=3] [ref=f1e375]
+                - paragraph [ref=f1e151]: Active
+              - generic [ref=f1e152]:
+                - paragraph [ref=f1e153]: Unique ID:project_004
+                - paragraph [ref=f1e154]:
+                  - generic [ref=f1e155]: "States:"
+                  - text: Andaman & Nicobar (3), Andhra Pradesh (13), Assam (33), Bihar (38), Chandigarh (1), Chhatisgarh (28), Dadra & Nagar Haveli & Daman & Diu (3), Delhi (11), Goa (2), Gujarat (34), Haryana (22), Himachal Pradesh (12), Jammu And Kashmir (22), Jharkhand (24), Karnataka (30), Kerala (14), Ladakh (2), Lakshadweep (1), Madhya Pradesh (52), Maharashtra (37), Manipur (15), Mizoram (8), Odisha (30), Puducherry (3), Punjab (22), Rajasthan (34), Sikkim (4), Tamil Nadu (37), Telangana (33), Tripura (8), Uttarakhand (13), Uttarpradesh (75), West Bengal (24)
+                - paragraph [ref=f1e156]:
+                  - generic [ref=f1e157]: "Crops:"
+                  - text: Apple, Black gram, Chick Pea, Chilli, Cotton, Grape (14), Green gram, Groundnut, Maize (2), Mustard, Paddy (22), Potato, Soybean, Tomato, Wheat
+                - paragraph [ref=f1e158]: Created Date:02/03/2026
+              - button "View" [ref=f1e376] [cursor=pointer]
+            - generic [ref=f1e161]:
+              - generic [ref=f1e162]:
+                - heading "Niruthi_Mitsui_General" [level=3] [ref=f1e377]
+                - paragraph [ref=f1e167]: Active
+              - generic [ref=f1e168]:
+                - paragraph [ref=f1e169]: Unique ID:project_003
+                - paragraph [ref=f1e170]:
+                  - generic [ref=f1e171]: "States:"
+                  - text: Maharashtra (2)
+                - paragraph [ref=f1e172]:
+                  - generic [ref=f1e173]: "Crops:"
+                  - text: Grape (14)
+                - paragraph [ref=f1e174]: Created Date:02/12/2025
+              - button "View" [ref=f1e378] [cursor=pointer]
+            - generic [ref=f1e177]:
+              - generic [ref=f1e178]:
+                - heading "Bajaj Fans1" [level=3] [ref=f1e379]
+                - paragraph [ref=f1e183]: Active
+              - generic [ref=f1e184]:
+                - paragraph [ref=f1e185]: Unique ID:project_002
+                - paragraph [ref=f1e186]:
+                  - generic [ref=f1e187]: "States:"
+                  - text: Andhra Pradesh (13)
+                - paragraph [ref=f1e188]:
+                  - generic [ref=f1e189]: "Crops:"
+                  - text: Cotton, Paddy (22), Soybean
+                - paragraph [ref=f1e190]: Crop Variety is disabled in the client configuration, so the configured varieties are not shown to the client.
+                - paragraph [ref=f1e191]: Created Date:04/11/2025
+              - button "View" [ref=f1e380] [cursor=pointer]
+            - generic [ref=f1e194]:
+              - generic [ref=f1e195]:
+                - heading "Grape_Management" [level=3] [ref=f1e381]
+                - paragraph [ref=f1e200]: Active
+              - generic [ref=f1e201]:
+                - paragraph [ref=f1e202]: Unique ID:project_001
+                - paragraph [ref=f1e203]:
+                  - generic [ref=f1e204]: "States:"
+                  - text: Maharashtra (2)
+                - paragraph [ref=f1e205]:
+                  - generic [ref=f1e206]: "Crops:"
+                  - text: Grape (14)
+                - paragraph [ref=f1e207]: Created Date:24/09/2025
+              - button "View" [ref=f1e382] [cursor=pointer]

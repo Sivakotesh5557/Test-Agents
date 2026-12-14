@@ -1,0 +1,93 @@
+- generic [ref=e1]:
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - heading [level=1] [ref=e668]: Client Management
+      - generic [ref=e27]:
+        - button [ref=e669] [cursor=pointer]
+        - button [ref=e670] [cursor=pointer]: Niruthi Super User
+        - button [ref=e671] [cursor=pointer]
+    - generic [ref=e31]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - link [ref=e672] [cursor=pointer]:
+            - /url: /
+            - paragraph [ref=e40]: Dashboard
+          - link [ref=e674] [cursor=pointer]:
+            - /url: /manage-clients
+            - paragraph [ref=e46]: Clients
+          - link [ref=e676] [cursor=pointer]:
+            - /url: /manage-projects
+            - paragraph [ref=e52]: Projects
+          - paragraph [ref=e57] [cursor=pointer]: Users
+          - paragraph [ref=e62] [cursor=pointer]: Farms
+          - paragraph [ref=e67] [cursor=pointer]: Map View
+          - link [ref=e681] [cursor=pointer]:
+            - /url: /crops
+            - paragraph [ref=e73]: Crops
+          - link [ref=e683] [cursor=pointer]:
+            - /url: /infestation
+            - paragraph [ref=e79]: Infestations
+          - paragraph [ref=e84] [cursor=pointer]: Master Data
+          - link [ref=e686] [cursor=pointer]:
+            - /url: /configurations
+            - paragraph [ref=e90]: Configuration
+        - button [ref=e688] [cursor=pointer]:
+          - generic [ref=e95]: Collapse
+      - main [ref=e96]:
+        - generic [ref=e335]:
+          - generic [ref=e337]:
+            - textbox [ref=e689]:
+              - /placeholder: Search by Name or Phone
+              - text: qa-no-such-client-000
+            - button [ref=e690] [cursor=pointer]: Add
+          - generic [ref=e344]:
+            - generic [ref=e666]: No data found
+            - generic [ref=e503]:
+              - navigation [ref=e691]:
+                - list [ref=e508]:
+                  - listitem [ref=e509]:
+                    - button [disabled]
+                  - listitem [ref=e510]:
+                    - button [ref=e692] [cursor=pointer]: "1"
+                  - listitem [ref=e512]:
+                    - button [disabled]
+              - generic [ref=e513]:
+                - generic [ref=e514]: "Rows per page:"
+                - generic [ref=e516]:
+                  - combobox [ref=e693] [cursor=pointer]: "10"
+                  - textbox [aria-hidden]: "10"
+                  - group [aria-hidden]
+  - generic [aria-hidden] [ref=e333]: "2"
+  - dialog "Add New Client close" [ref=e696]:
+    - heading "Add New Client close" [level=2] [ref=e697]:
+      - generic [ref=e698]:
+        - generic [ref=e699]: Add New Client
+        - button "close" [ref=e700] [cursor=pointer]
+    - generic [ref=e704]:
+      - generic [ref=e705]:
+        - generic [ref=e706]: Client Name*
+        - textbox "Enter client name" [ref=e707]
+        - paragraph [ref=e739]: Client name must contain alphabets, numbers, hyphens, dots only
+      - generic [ref=e708]:
+        - generic [ref=e709]: Client Email*
+        - textbox "Enter email address" [ref=e710]
+        - paragraph [ref=e740]: Invalid email format
+      - generic [ref=e711]:
+        - generic [ref=e712]: Contact Number*
+        - textbox "Enter 10-digit phone number" [ref=e713]
+        - paragraph [ref=e741]: Phone number must be a 10-digit number
+      - generic [ref=e714]:
+        - generic [ref=e715]: Client Logo
+        - button "Choose File" [ref=e716]
+      - generic [ref=e717]:
+        - generic [ref=e718]: Status
+        - radiogroup [ref=e719]:
+          - generic [ref=e720] [cursor=pointer]:
+            - radio "Active" [checked] [ref=e722]
+            - generic [ref=e728]: Active
+          - generic [ref=e729] [cursor=pointer]:
+            - radio "Inactive" [ref=e731]
+            - generic [ref=e735]: Inactive
+    - generic [ref=e736]:
+      - button "Cancel" [ref=e737] [cursor=pointer]
+      - button "Create Client" [active] [ref=e738] [cursor=pointer]

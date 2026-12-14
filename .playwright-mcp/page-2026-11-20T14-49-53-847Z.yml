@@ -1,0 +1,130 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - region "Notifications Alt+T"
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - img "InfestSnapNavbarLogo" [ref=e1802]
+        - heading "Create Infestation" [level=1] [ref=e2387]
+        - generic [ref=e54]:
+          - button "Toggle user menu" [ref=e1804] [cursor=pointer]
+          - button "Niruthi Super User" [ref=e1805] [cursor=pointer]
+          - button "Toggle user menu" [ref=e1806] [cursor=pointer]
+      - generic [ref=e58]:
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - link [ref=e1807] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e64]:
+                - img "Dashboard" [ref=e1808]
+                - paragraph [ref=e67]: Dashboard
+            - link [ref=e1809] [cursor=pointer]:
+              - /url: /manage-clients
+              - generic [ref=e70]:
+                - img "Clients" [ref=e1810]
+                - paragraph [ref=e73]: Clients
+            - link [ref=e1811] [cursor=pointer]:
+              - /url: /manage-projects
+              - generic [ref=e76]:
+                - img "Projects" [ref=e1812]
+                - paragraph [ref=e79]: Projects
+            - generic [ref=e81] [cursor=pointer]:
+              - img "Users" [ref=e1813]
+              - paragraph [ref=e84]: Users
+            - generic [ref=e86] [cursor=pointer]:
+              - img "Farms" [ref=e1814]
+              - paragraph [ref=e89]: Farms
+            - generic [ref=e91] [cursor=pointer]:
+              - img "Map View" [ref=e1815]
+              - paragraph [ref=e94]: Map View
+            - link [ref=e1816] [cursor=pointer]:
+              - /url: /crops
+              - generic [ref=e97]:
+                - img "Crops" [ref=e1817]
+                - paragraph [ref=e100]: Crops
+            - link [ref=e1818] [cursor=pointer]:
+              - /url: /infestation
+              - generic [ref=e103]:
+                - img "Infestations" [ref=e1819]
+                - paragraph [ref=e106]: Infestations
+            - generic [ref=e108] [cursor=pointer]:
+              - img "Master Data" [ref=e1820]
+              - paragraph [ref=e111]: Master Data
+            - link [ref=e1821] [cursor=pointer]:
+              - /url: /configurations
+              - generic [ref=e114]:
+                - img "Configuration" [ref=e1822]
+                - paragraph [ref=e117]: Configuration
+          - button "Collapse sidebar" [ref=e1823] [cursor=pointer]:
+            - generic [ref=e122]: Collapse
+        - main [ref=e123]:
+          - generic [ref=e2388]:
+            - button "Back" [ref=e2389] [cursor=pointer]
+            - generic [ref=e2392]:
+              - heading "Details" [level=6] [ref=e2393]
+              - generic [ref=e2394]:
+                - generic [ref=e2395]:
+                  - generic:
+                    - text: Crop
+                    - generic [aria-hidden]: "*"
+                  - generic [ref=e2396]:
+                    - combobox "Crop" [ref=e2397] [cursor=pointer]
+                    - textbox [aria-hidden]
+                    - group [aria-hidden]:
+                      - generic: Crop *
+                - generic [ref=e2398]:
+                  - generic:
+                    - text: Infestation Name
+                    - generic [aria-hidden]: "*"
+                  - generic [ref=e2399]:
+                    - textbox "Infestation Name" [ref=e2400]
+                    - group [aria-hidden]:
+                      - generic: Infestation Name *
+                - generic [ref=e2401]:
+                  - button "Upload image" [ref=e2403] [cursor=pointer]
+                  - generic [ref=e2407]:
+                    - paragraph [ref=e2408]: Lifecycle image
+                    - text: Optional
+            - generic [ref=e2409]:
+              - tablist [ref=e2412]:
+                - tab "Low (1)" [selected] [ref=e2413] [cursor=pointer]
+                - tab "Moderate (0)" [ref=e2416] [cursor=pointer]
+                - tab "High (0)" [ref=e2419] [cursor=pointer]
+              - button "Add Recommendation" [ref=e2424] [cursor=pointer]
+            - generic [ref=e2430]:
+              - generic [ref=e2431]:
+                - generic [ref=e2432]:
+                  - generic [ref=e2433]: DAS
+                  - generic [ref=e2434]:
+                    - spinbutton "DAS" [ref=e2435]
+                    - group [aria-hidden]:
+                      - generic: DAS
+                  - paragraph [ref=e2436]: Empty means 365
+                - button "Upload image" [ref=e2438] [cursor=pointer]
+              - generic [ref=e2442]:
+                - generic [ref=e2443]:
+                  - text: Recommendation
+                  - generic [aria-hidden] [ref=e2444]: "*"
+                - generic [ref=e2446]:
+                  - generic [ref=e2447]:
+                    - generic [ref=e2449]:
+                      - button "Normal" [ref=e2450] [cursor=pointer]
+                      - text: Heading 1 Heading 2 Heading 3 Normal
+                    - generic [ref=e2454]:
+                      - button [ref=e2455] [cursor=pointer]
+                      - button [ref=e2459] [cursor=pointer]
+                      - button [ref=e2462] [cursor=pointer]
+                      - button [ref=e2466] [cursor=pointer]
+                    - generic [ref=e2471]:
+                      - button [ref=e2472] [cursor=pointer]
+                      - button [ref=e2477] [cursor=pointer]
+                    - button [ref=e2480] [cursor=pointer]
+                  - generic [ref=e2486]:
+                    - generic [ref=e2487]:
+                      - text: Write the recommendation...
+                      - paragraph [ref=e2488]
+                    - text: "Visit URL: EditRemove"
+              - button "Delete" [ref=e2489] [cursor=pointer]
+            - generic [ref=e2492]:
+              - button "Reset" [disabled]
+              - button "Submit" [ref=e2493] [cursor=pointer]
+  - generic [aria-hidden] [ref=e361]: "2"

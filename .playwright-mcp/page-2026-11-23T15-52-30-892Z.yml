@@ -1,0 +1,136 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - region "Notifications Alt+T"
+    - generic [ref=f1e49]:
+      - generic [ref=f1e50]:
+        - img "InfestSnapNavbarLogo" [ref=f1e1136]
+        - heading "Infestation Level Details" [level=1] [ref=f1e2127]
+        - generic [ref=f1e54]:
+          - button "Toggle user menu" [ref=f1e1138] [cursor=pointer]
+          - button "Niruthi Super User" [expanded] [active] [ref=f1e1139] [cursor=pointer]
+          - button "Toggle user menu" [ref=f1e1140] [cursor=pointer]
+          - generic [ref=f1e2218]:
+            - button "User Profile" [ref=f1e2219] [cursor=pointer]
+            - button "Logout" [ref=f1e2220] [cursor=pointer]
+      - generic [ref=f1e58]:
+        - generic [ref=f1e60]:
+          - generic [ref=f1e61]:
+            - link [ref=f1e1141] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f1e64]:
+                - img "Dashboard" [ref=f1e1142]
+                - paragraph [ref=f1e67]: Dashboard
+            - link [ref=f1e1143] [cursor=pointer]:
+              - /url: /manage-clients
+              - generic [ref=f1e70]:
+                - img "Clients" [ref=f1e1144]
+                - paragraph [ref=f1e73]: Clients
+            - link [ref=f1e1145] [cursor=pointer]:
+              - /url: /manage-projects
+              - generic [ref=f1e76]:
+                - img "Projects" [ref=f1e1146]
+                - paragraph [ref=f1e79]: Projects
+            - generic [ref=f1e81] [cursor=pointer]:
+              - img "Users" [ref=f1e1147]
+              - paragraph [ref=f1e84]: Users
+            - generic [ref=f1e86] [cursor=pointer]:
+              - img "Farms" [ref=f1e1148]
+              - paragraph [ref=f1e89]: Farms
+            - generic [ref=f1e91] [cursor=pointer]:
+              - img "Map View" [ref=f1e1149]
+              - paragraph [ref=f1e94]: Map View
+            - link [ref=f1e1150] [cursor=pointer]:
+              - /url: /crops
+              - generic [ref=f1e97]:
+                - img "Crops" [ref=f1e1151]
+                - paragraph [ref=f1e100]: Crops
+            - link [ref=f1e1152] [cursor=pointer]:
+              - /url: /infestation
+              - generic [ref=f1e103]:
+                - img "Infestations" [ref=f1e1153]
+                - paragraph [ref=f1e106]: Infestations
+            - generic [ref=f1e108] [cursor=pointer]:
+              - img "Master Data" [ref=f1e1154]
+              - paragraph [ref=f1e111]: Master Data
+            - link [ref=f1e1155] [cursor=pointer]:
+              - /url: /configurations
+              - generic [ref=f1e114]:
+                - img "Configuration" [ref=f1e1156]
+                - paragraph [ref=f1e117]: Configuration
+          - button "Collapse sidebar" [ref=f1e1157] [cursor=pointer]:
+            - generic [ref=f1e122]: Collapse
+        - main [ref=f1e123]:
+          - generic [ref=f1e2128]:
+            - button "Back" [ref=f1e2129] [cursor=pointer]
+            - generic [ref=f1e2132]:
+              - generic [ref=f1e2133]:
+                - generic [ref=f1e2134]:
+                  - strong [ref=f1e2135]: "Infestation Name:"
+                  - text: Alternaria Leaf Spot
+                - generic [ref=f1e2136]:
+                  - strong [ref=f1e2137]: "Crop:"
+                  - text: Apple
+              - button "Add Recommendation" [ref=f1e2139] [cursor=pointer]
+            - table [ref=f1e2144]:
+              - rowgroup [ref=f1e2145]:
+                - row [ref=f1e2146]:
+                  - columnheader "S.No." [ref=f1e2147]
+                  - columnheader "Level" [ref=f1e2148]
+                  - columnheader "Recommendation" [ref=f1e2149]
+                  - columnheader "DAP" [ref=f1e2150]
+                  - columnheader "Image" [ref=f1e2151]
+                  - columnheader "Actions" [ref=f1e2152]
+              - rowgroup [ref=f1e2153]:
+                - row [ref=f1e2154]:
+                  - cell "1" [ref=f1e2155]
+                  - cell "low" [ref=f1e2156]
+                  - cell [ref=f1e2157]:
+                    - paragraph [ref=f1e2159]: Use resistant cultivars (where available). Ensure good air circulation by pruning. Avoid excessive nitrogen. Sanitize orchard floor of fallen leaves and debris. Prune crowded canopy regularly. Spray Trichoderma harzianum or Bacillus subtilis @ 2-3 ml/litre water (1.5-2 L/acre) bi-weekly Copper oxychloride 50% WP @ 2.5 g/litre (5 kg/acre), especially pre-monsoon.
+                  - cell "365" [ref=f1e2160]
+                  - cell [ref=f1e2161]:
+                    - generic [ref=f1e2162]:
+                      - button "Preview low level" [ref=f1e2163] [cursor=pointer]:
+                        - img "low level" [ref=f1e2165]
+                      - button "Replace image" [ref=f1e2166] [cursor=pointer]
+                  - cell [ref=f1e2169]:
+                    - generic [ref=f1e2170]:
+                      - link "Modify" [ref=f1e2171] [cursor=pointer]:
+                        - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=edit&level=1163
+                        - img "Edit" [ref=f1e2172]
+                      - link "Translations" [ref=f1e2173] [cursor=pointer]:
+                        - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=translate&level=1163
+                - row [ref=f1e2176]:
+                  - cell "2" [ref=f1e2177]
+                  - cell "moderate" [ref=f1e2178]
+                  - cell "Ensure good drainage and reduce shade. Improve spacing in dense orchards. Remove and destroy infected leaves and twigs. Use Pseudomonas fluorescens @ 2 ml/litre (1.5-2 L/acre) every 10-15 days. Mancozeb 75% WP @ 2 g/litre (4-5 kg/acre)- Azoxystrobin 11% + Tebuconazole 18.3% SC @ 0.8 ml/litre (300 ml/acre)." [ref=f1e2179]
+                  - cell "365" [ref=f1e2181]
+                  - cell [ref=f1e2182]:
+                    - generic [ref=f1e2183]:
+                      - button "Preview moderate level" [ref=f1e2184] [cursor=pointer]:
+                        - img "moderate level" [ref=f1e2186]
+                      - button "Replace image" [ref=f1e2187] [cursor=pointer]
+                  - cell [ref=f1e2190]:
+                    - generic [ref=f1e2191]:
+                      - link "Modify" [ref=f1e2192] [cursor=pointer]:
+                        - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=edit&level=1164
+                        - img "Edit" [ref=f1e2193]
+                      - link "Translations" [ref=f1e2194] [cursor=pointer]:
+                        - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=translate&level=1164
+                - row [ref=f1e2197]:
+                  - cell "3" [ref=f1e2198]
+                  - cell "high" [ref=f1e2199]
+                  - cell "Reduce overhead irrigation and moisture on foliage. Apply balanced nutrients. Aggressive removal of infected material in and around orchard. Ampelomyces quisqualis @ 1.5-2 L/acre, under high humidity (dusk/dawn spraying preferred). Propiconazole 25% EC @ 1 ml/litre (400 ml/acre)- Difenoconazole 25% EC @ 0.5 ml/litre (200 ml/acre), repeat in 10-12 days." [ref=f1e2200]
+                  - cell "365" [ref=f1e2202]
+                  - cell [ref=f1e2203]:
+                    - generic [ref=f1e2204]:
+                      - button "Preview high level" [ref=f1e2205] [cursor=pointer]:
+                        - img "high level" [ref=f1e2207]
+                      - button "Replace image" [ref=f1e2208] [cursor=pointer]
+                  - cell [ref=f1e2211]:
+                    - generic [ref=f1e2212]:
+                      - link "Modify" [ref=f1e2213] [cursor=pointer]:
+                        - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=edit&level=1165
+                        - img "Edit" [ref=f1e2214]
+                      - link "Translations" [ref=f1e2215] [cursor=pointer]:
+                        - /url: /infestation/8b20a9a8-5bac-45eb-8c9e-7fcf0b6fa449?mode=translate&level=1165
+  - generic [aria-hidden] [ref=f1e360]: "2"

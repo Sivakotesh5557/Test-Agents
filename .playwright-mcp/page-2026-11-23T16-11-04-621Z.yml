@@ -1,0 +1,271 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - region "Notifications Alt+T"
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - img "InfestSnapNavbarLogo" [ref=e1172]
+        - heading "Infestations" [level=1] [ref=e2064]
+        - generic [ref=e27]:
+          - button "Toggle user menu" [ref=e1174] [cursor=pointer]
+          - button "Niruthi Super User" [ref=e1175] [cursor=pointer]
+          - button "Toggle user menu" [ref=e1176] [cursor=pointer]
+      - generic [ref=e31]:
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - link [ref=e1177] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e37]:
+                - img "Dashboard" [ref=e1178]
+                - paragraph [ref=e40]: Dashboard
+            - link [ref=e1179] [cursor=pointer]:
+              - /url: /manage-clients
+              - generic [ref=e43]:
+                - img "Clients" [ref=e1180]
+                - paragraph [ref=e46]: Clients
+            - link [ref=e1181] [cursor=pointer]:
+              - /url: /manage-projects
+              - generic [ref=e49]:
+                - img "Projects" [ref=e1182]
+                - paragraph [ref=e52]: Projects
+            - generic [ref=e54] [cursor=pointer]:
+              - img "Users" [ref=e1183]
+              - paragraph [ref=e57]: Users
+            - generic [ref=e59] [cursor=pointer]:
+              - img "Farms" [ref=e1184]
+              - paragraph [ref=e62]: Farms
+            - generic [ref=e64] [cursor=pointer]:
+              - img "Map View" [ref=e1185]
+              - paragraph [ref=e67]: Map View
+            - link [ref=e1186] [cursor=pointer]:
+              - /url: /crops
+              - generic [ref=e70]:
+                - img "Crops" [ref=e1187]
+                - paragraph [ref=e73]: Crops
+            - link [ref=e1188] [cursor=pointer]:
+              - /url: /infestation
+              - generic [ref=e76]:
+                - img "Infestations" [ref=e1189]
+                - paragraph [ref=e79]: Infestations
+            - generic [ref=e81] [cursor=pointer]:
+              - img "Master Data" [ref=e1190]
+              - paragraph [ref=e84]: Master Data
+            - link [ref=e1191] [cursor=pointer]:
+              - /url: /configurations
+              - generic [ref=e87]:
+                - img "Configuration" [ref=e1192]
+                - paragraph [ref=e90]: Configuration
+          - button "Collapse sidebar" [ref=e1193] [cursor=pointer]:
+            - generic [ref=e95]: Collapse
+        - main [ref=e96]:
+          - generic [ref=e2065]:
+            - generic [ref=e2066]:
+              - generic [ref=e2067]:
+                - generic [ref=e2068]:
+                  - generic [ref=e2069]: Crop
+                  - generic [ref=e2070]:
+                    - combobox "Crop All Crops" [ref=e2071] [cursor=pointer]: All Crops
+                    - textbox [aria-hidden]
+                    - group [aria-hidden]:
+                      - generic: Crop
+                - generic [ref=e2072]:
+                  - generic [ref=e2073]: Status
+                  - generic [ref=e2074]:
+                    - combobox "Status All" [ref=e2075] [cursor=pointer]: All
+                    - textbox [aria-hidden]
+                    - group [aria-hidden]:
+                      - generic: Status
+              - generic [ref=e2076]:
+                - generic [ref=e2077]:
+                  - generic: Search
+                  - generic [ref=e2078]:
+                    - textbox "Search" [ref=e2079]:
+                      - /placeholder: Search by Infestation Name or Crop...
+                    - group [aria-hidden]:
+                      - generic: Search
+                - button "Reset" [disabled]
+                - button "Add Infestation" [ref=e2080] [cursor=pointer]:
+                  - generic [ref=e2081]: Add
+            - generic [ref=e2082]:
+              - table [ref=e2084]:
+                - rowgroup [ref=e2085]:
+                  - row [ref=e2086]:
+                    - columnheader "S.No." [ref=e2087]
+                    - columnheader "Infestation Name" [ref=e2088]
+                    - columnheader "Crop" [ref=e2089]
+                    - columnheader "Key Word" [ref=e2090]
+                    - columnheader "Lifecycle" [ref=e2091]
+                    - columnheader "Status" [ref=e2092]
+                    - columnheader "Actions" [ref=e2093]
+                - rowgroup [ref=e2094]:
+                  - row [ref=e2095]:
+                    - cell "1" [ref=e2096]
+                    - cell "Alternaria Leaf Spot" [ref=e2097]
+                    - cell "Apple" [ref=e2098]
+                    - cell "alternaria-leaf-spot" [ref=e2099]
+                    - cell [ref=e2100]:
+                      - button "Upload image" [ref=e2102] [cursor=pointer]
+                    - cell [ref=e2106]:
+                      - paragraph [ref=e2109]: Active
+                    - cell [ref=e2110]:
+                      - generic [ref=e2111]:
+                        - button "Details" [ref=e2112] [cursor=pointer]
+                        - button "Deactivate" [ref=e2115] [cursor=pointer]
+                        - button "Symptoms" [ref=e2118] [cursor=pointer]
+                  - row [ref=e2121]:
+                    - cell "2" [ref=e2122]
+                    - cell "Apple Bark Borer" [ref=e2123]
+                    - cell "Apple" [ref=e2124]
+                    - cell "apple-bark-borer" [ref=e2125]
+                    - cell [ref=e2126]:
+                      - button "Upload image" [ref=e2128] [cursor=pointer]
+                    - cell [ref=e2132]:
+                      - paragraph [ref=e2135]: Active
+                    - cell [ref=e2136]:
+                      - generic [ref=e2137]:
+                        - button "Details" [ref=e2138] [cursor=pointer]
+                        - button "Deactivate" [ref=e2141] [cursor=pointer]
+                        - button "Symptoms" [ref=e2144] [cursor=pointer]
+                  - row [ref=e2147]:
+                    - cell "3" [ref=e2148]
+                    - cell "Apple Maggot" [ref=e2149]
+                    - cell "Apple" [ref=e2150]
+                    - cell "apple-maggot" [ref=e2151]
+                    - cell [ref=e2152]:
+                      - button "Upload image" [ref=e2154] [cursor=pointer]
+                    - cell [ref=e2158]:
+                      - paragraph [ref=e2161]: Active
+                    - cell [ref=e2162]:
+                      - generic [ref=e2163]:
+                        - button "Details" [ref=e2164] [cursor=pointer]
+                        - button "Deactivate" [ref=e2167] [cursor=pointer]
+                        - button "Symptoms" [ref=e2170] [cursor=pointer]
+                  - row [ref=e2173]:
+                    - cell "4" [ref=e2174]
+                    - cell "Apple Mosaic Virus" [ref=e2175]
+                    - cell "Apple" [ref=e2176]
+                    - cell "apple-mosaic-virus" [ref=e2177]
+                    - cell [ref=e2178]:
+                      - button "Upload image" [ref=e2180] [cursor=pointer]
+                    - cell [ref=e2184]:
+                      - paragraph [ref=e2187]: Active
+                    - cell [ref=e2188]:
+                      - generic [ref=e2189]:
+                        - button "Details" [ref=e2190] [cursor=pointer]
+                        - button "Deactivate" [ref=e2193] [cursor=pointer]
+                        - button "Symptoms" [ref=e2196] [cursor=pointer]
+                  - row [ref=e2199]:
+                    - cell "5" [ref=e2200]
+                    - cell "Apple Scab" [ref=e2201]
+                    - cell "Apple" [ref=e2202]
+                    - cell "apple-scab" [ref=e2203]
+                    - cell [ref=e2204]:
+                      - button "Upload image" [ref=e2206] [cursor=pointer]
+                    - cell [ref=e2210]:
+                      - paragraph [ref=e2213]: Active
+                    - cell [ref=e2214]:
+                      - generic [ref=e2215]:
+                        - button "Details" [ref=e2216] [cursor=pointer]
+                        - button "Deactivate" [ref=e2219] [cursor=pointer]
+                        - button "Symptoms" [ref=e2222] [cursor=pointer]
+                  - row [ref=e2225]:
+                    - cell "6" [ref=e2226]
+                    - cell "Codling Moth" [ref=e2227]
+                    - cell "Apple" [ref=e2228]
+                    - cell "codling-moth" [ref=e2229]
+                    - cell [ref=e2230]:
+                      - button "Upload image" [ref=e2232] [cursor=pointer]
+                    - cell [ref=e2236]:
+                      - paragraph [ref=e2239]: Active
+                    - cell [ref=e2240]:
+                      - generic [ref=e2241]:
+                        - button "Details" [ref=e2242] [cursor=pointer]
+                        - button "Deactivate" [ref=e2245] [cursor=pointer]
+                        - button "Symptoms" [ref=e2248] [cursor=pointer]
+                  - row [ref=e2251]:
+                    - cell "7" [ref=e2252]
+                    - cell "Fire Blight" [ref=e2253]
+                    - cell "Apple" [ref=e2254]
+                    - cell "fire-blight" [ref=e2255]
+                    - cell [ref=e2256]:
+                      - button "Upload image" [ref=e2258] [cursor=pointer]
+                    - cell [ref=e2262]:
+                      - paragraph [ref=e2265]: Active
+                    - cell [ref=e2266]:
+                      - generic [ref=e2267]:
+                        - button "Details" [ref=e2268] [cursor=pointer]
+                        - button "Deactivate" [ref=e2271] [cursor=pointer]
+                        - button "Symptoms" [ref=e2274] [cursor=pointer]
+                  - row [ref=e2277]:
+                    - cell "8" [ref=e2278]
+                    - cell "Fruit Flies" [ref=e2279]
+                    - cell "Apple" [ref=e2280]
+                    - cell "fruit-flies" [ref=e2281]
+                    - cell [ref=e2282]:
+                      - button "Upload image" [ref=e2284] [cursor=pointer]
+                    - cell [ref=e2288]:
+                      - paragraph [ref=e2291]: Inactive
+                    - cell [ref=e2292]:
+                      - generic [ref=e2293]:
+                        - button "Details" [ref=e2294] [cursor=pointer]
+                        - button "Activate" [ref=e2297] [cursor=pointer]
+                        - button "Symptoms" [ref=e2300] [cursor=pointer]
+                  - row [ref=e2303]:
+                    - cell "9" [ref=e2304]
+                    - cell "Leaf Hopper" [ref=e2305]
+                    - cell "Apple" [ref=e2306]
+                    - cell "leaf-hopper" [ref=e2307]
+                    - cell [ref=e2308]:
+                      - button "Upload image" [ref=e2310] [cursor=pointer]
+                    - cell [ref=e2314]:
+                      - paragraph [ref=e2317]: Inactive
+                    - cell [ref=e2318]:
+                      - generic [ref=e2319]:
+                        - button "Details" [ref=e2320] [cursor=pointer]
+                        - button "Activate" [ref=e2323] [cursor=pointer]
+                        - button "Symptoms" [ref=e2326] [cursor=pointer]
+                  - row [ref=e2329]:
+                    - cell "10" [ref=e2330]
+                    - cell "Leaf Miner" [ref=e2331]
+                    - cell "Apple" [ref=e2332]
+                    - cell "leaf-miner" [ref=e2333]
+                    - cell [ref=e2334]:
+                      - generic [ref=e2335]:
+                        - button "Preview Leaf Miner lifecycle" [ref=e2336] [cursor=pointer]:
+                          - img "Leaf Miner lifecycle" [ref=e2338]
+                        - button "Replace image" [ref=e2339] [cursor=pointer]
+                    - cell [ref=e2342]:
+                      - paragraph [ref=e2345]: Active
+                    - cell [ref=e2346]:
+                      - generic [ref=e2347]:
+                        - button "Details" [ref=e2348] [cursor=pointer]
+                        - button "Deactivate" [ref=e2351] [cursor=pointer]
+                        - button "Symptoms" [ref=e2354] [cursor=pointer]
+              - generic [ref=e2358]:
+                - generic [ref=e2359]: Showing 1-10 entries of 255
+                - navigation "pagination navigation" [ref=e2362]:
+                  - list [ref=e2363]:
+                    - listitem [ref=e2364]:
+                      - button "Go to previous page" [disabled]
+                    - listitem [ref=e2365]:
+                      - button "page 1" [ref=e2366] [cursor=pointer]: "1"
+                    - listitem [ref=e2367]:
+                      - button "Go to page 2" [ref=e2368] [cursor=pointer]: "2"
+                    - listitem [ref=e2369]:
+                      - button "Go to page 3" [ref=e2370] [cursor=pointer]: "3"
+                    - listitem [ref=e2371]:
+                      - button "Go to page 4" [ref=e2372] [cursor=pointer]: "4"
+                    - listitem [ref=e2373]:
+                      - button "Go to page 5" [ref=e2374] [cursor=pointer]: "5"
+                    - listitem [ref=e2375]:
+                      - generic [ref=e2376]: …
+                    - listitem [ref=e2377]:
+                      - button "Go to page 26" [ref=e2378] [cursor=pointer]: "26"
+                    - listitem [ref=e2379]:
+                      - button "Go to next page" [ref=e2380] [cursor=pointer]
+                - generic [ref=e2383]:
+                  - generic [ref=e2384]: "Rows per page:"
+                  - generic [ref=e2386]:
+                    - combobox "Rows per page" [ref=e2387] [cursor=pointer]: "10"
+                    - textbox [aria-hidden]: "10"
+                    - group [aria-hidden]
+  - generic [aria-hidden] [ref=e333]: "2"

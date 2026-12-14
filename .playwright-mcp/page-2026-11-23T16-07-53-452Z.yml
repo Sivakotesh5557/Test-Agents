@@ -1,0 +1,124 @@
+- generic [ref=e1]:
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - heading [level=1] [ref=e601]: Project Management
+      - generic [ref=e27]:
+        - button [ref=e602] [cursor=pointer]
+        - button [ref=e603] [cursor=pointer]: Niruthi Super User
+        - button [ref=e604] [cursor=pointer]
+    - generic [ref=e31]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - link [ref=e605] [cursor=pointer]:
+            - /url: /
+            - paragraph [ref=e40]: Dashboard
+          - link [ref=e607] [cursor=pointer]:
+            - /url: /manage-clients
+            - paragraph [ref=e46]: Clients
+          - link [ref=e609] [cursor=pointer]:
+            - /url: /manage-projects
+            - paragraph [ref=e52]: Projects
+          - paragraph [ref=e57] [cursor=pointer]: Users
+          - paragraph [ref=e62] [cursor=pointer]: Farms
+          - paragraph [ref=e67] [cursor=pointer]: Map View
+          - link [ref=e614] [cursor=pointer]:
+            - /url: /crops
+            - paragraph [ref=e73]: Crops
+          - link [ref=e616] [cursor=pointer]:
+            - /url: /infestation
+            - paragraph [ref=e79]: Infestations
+          - paragraph [ref=e84] [cursor=pointer]: Master Data
+          - link [ref=e619] [cursor=pointer]:
+            - /url: /configurations
+            - paragraph [ref=e90]: Configuration
+        - button [ref=e621] [cursor=pointer]:
+          - generic [ref=e95]: Collapse
+      - main [ref=e96]:
+        - generic [ref=e336]:
+          - generic [ref=e338]:
+            - generic [ref=e340]:
+              - generic [ref=e341]: Client
+              - generic [ref=e342]:
+                - combobox [ref=e622] [cursor=pointer]: Niruthi
+                - textbox [aria-hidden]: 71b3d997-15dd-423d-b732-28189fda27cb
+                - group [aria-hidden]:
+                  - generic: Client
+            - generic [ref=e344]:
+              - textbox [ref=e623]:
+                - /placeholder: Search by Project Name...
+                - text: Niruthi_DRF_General
+              - button [ref=e624] [cursor=pointer]: Reset
+          - generic [ref=e584]:
+            - generic [ref=e585]:
+              - heading [level=3] [ref=e625]: Niruthi_DRF_General
+              - paragraph [ref=e590]: Active
+            - generic [ref=e591]:
+              - paragraph [ref=e592]: Unique ID:project_007
+              - paragraph [ref=e593]:
+                - generic [ref=e594]: "States:"
+                - text: Andhra Pradesh (1)
+              - paragraph [ref=e595]:
+                - generic [ref=e596]: "Crops:"
+                - text: Maize (2), Mustard, Paddy (22)
+              - paragraph [ref=e597]: Created Date:30/07/2026
+            - button [ref=e626] [cursor=pointer]: View
+  - generic [aria-hidden] [ref=e333]: "2"
+  - dialog "Niruthi_DRF_General Active close" [active] [ref=e629]:
+    - heading [level=2] [ref=e630]:
+      - heading "Niruthi_DRF_General" [level=6] [ref=e631]
+      - paragraph [ref=e634]: Active
+      - button "close" [ref=e635] [cursor=pointer]
+    - generic [ref=e639]:
+      - generic [ref=e640]:
+        - paragraph [ref=e641]: Client
+        - paragraph [ref=e642]: Niruthi
+      - generic [ref=e643]:
+        - paragraph [ref=e644]: States & Districts
+        - generic [ref=e647]:
+          - generic [ref=e648]:
+            - heading "Andhra Pradesh" [level=6] [ref=e649]
+            - generic [ref=e650]: 1 district
+          - generic [ref=e651]: Srikakulam
+      - generic [ref=e654]:
+        - paragraph [ref=e655]: Crops & Varieties
+        - generic [ref=e657]:
+          - generic [ref=e658]: Mustard
+          - separator [ref=e661]
+          - generic [ref=e662]:
+            - generic [ref=e663]:
+              - heading "Maize" [level=6] [ref=e664]
+              - generic [ref=e665]: 2 varieties
+            - generic [ref=e666]:
+              - generic [ref=e667]: DKC 9133
+              - generic [ref=e669]: DKC 9217
+          - separator [ref=e671]
+          - generic [ref=e672]:
+            - generic [ref=e673]:
+              - heading "Paddy" [level=6] [ref=e674]
+              - generic [ref=e675]: 22 varieties
+            - generic [ref=e676]:
+              - generic [ref=e677]: Bharani
+              - generic [ref=e679]: BPT 2270
+              - generic [ref=e681]: BPT 5204 (Samba Mahsuri)
+              - generic [ref=e683]: Chandra
+              - generic [ref=e685]: CR 1009
+              - generic [ref=e687]: IR 64
+              - generic [ref=e689]: Jaya
+              - generic [ref=e691]: MTU 1001
+              - generic [ref=e693]: MTU 1010
+              - generic [ref=e695]: MTU 1061 (Indra)
+              - generic [ref=e697]: MTU 1075 (Pushyami)
+              - generic [ref=e699]: MTU 1121 (Sri Druthi)
+              - generic [ref=e701]: MTU 1156
+              - generic [ref=e703]: MTU 1282
+              - generic [ref=e705]: MTU 3626
+              - generic [ref=e707]: MTU 7029
+              - generic [ref=e709]: MTU 7029 (Swarna)
+              - generic [ref=e711]: RGL 11414
+              - generic [ref=e713]: RGL 1880
+              - generic [ref=e715]: RGL 2537
+              - generic [ref=e717]: Swarna
+              - generic [ref=e719]: Tarangini
+      - generic [ref=e721]:
+        - paragraph [ref=e722]: Created Date
+        - paragraph [ref=e723]: 30/07/2026

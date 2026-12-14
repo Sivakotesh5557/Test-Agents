@@ -1,0 +1,33 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - region "Notifications Alt+T":
+      - alert [ref=f1e2222] [cursor=pointer]:
+        - text: Logout Successful
+        - button "close" [ref=f1e2226]
+        - progressbar "notification timer" [ref=f1e2231]
+    - main [ref=f1e2234]:
+      - generic [ref=f1e2236]:
+        - generic [ref=f1e2238]:
+          - img "Logo" [ref=f1e2239]
+          - generic [ref=f1e2240]:
+            - generic [ref=f1e2241]:
+              - generic [ref=f1e2242]: Email
+              - generic [ref=f1e2243]:
+                - img "email-icon" [ref=f1e2245]
+                - textbox "Email" [ref=f1e2246]:
+                  - /placeholder: example@mail.com
+                - group [aria-hidden]:
+                  - generic: Email
+            - generic [ref=f1e2247]:
+              - generic [ref=f1e2248]: Password
+              - generic [ref=f1e2249]:
+                - img "password-icon" [ref=f1e2251]
+                - textbox "Password" [ref=f1e2252]
+                - generic "Show password" [ref=f1e2254]:
+                  - button "Show password" [ref=f1e2255] [cursor=pointer]
+                - group [aria-hidden]:
+                  - generic: Password
+            - paragraph [ref=f1e2258] [cursor=pointer]: Forgot Password?
+            - button "Login" [ref=f1e2259] [cursor=pointer]
+        - img "Sign In Illustration" [ref=f1e2261]
+  - generic [aria-hidden] [ref=f1e360]: "2"

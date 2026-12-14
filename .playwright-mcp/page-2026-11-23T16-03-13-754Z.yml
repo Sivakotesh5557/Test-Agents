@@ -1,0 +1,205 @@
+- generic [ref=e1]:
+  - generic [ref=e49]:
+    - generic [ref=e50]:
+      - heading [level=1] [ref=e678]: Dashboard
+      - generic [ref=e54]:
+        - button [ref=e679] [cursor=pointer]
+        - button [ref=e680] [cursor=pointer]: Niruthi Super User
+        - button [ref=e681] [cursor=pointer]
+    - generic [ref=e58]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - link [ref=e682] [cursor=pointer]:
+            - /url: /
+            - paragraph [ref=e67]: Dashboard
+          - link [ref=e684] [cursor=pointer]:
+            - /url: /manage-clients
+            - paragraph [ref=e73]: Clients
+          - link [ref=e686] [cursor=pointer]:
+            - /url: /manage-projects
+            - paragraph [ref=e79]: Projects
+          - paragraph [ref=e84] [cursor=pointer]: Users
+          - paragraph [ref=e89] [cursor=pointer]: Farms
+          - paragraph [ref=e94] [cursor=pointer]: Map View
+          - link [ref=e691] [cursor=pointer]:
+            - /url: /crops
+            - paragraph [ref=e100]: Crops
+          - link [ref=e693] [cursor=pointer]:
+            - /url: /infestation
+            - paragraph [ref=e106]: Infestations
+          - paragraph [ref=e111] [cursor=pointer]: Master Data
+          - link [ref=e696] [cursor=pointer]:
+            - /url: /configurations
+            - paragraph [ref=e117]: Configuration
+        - button [ref=e698] [cursor=pointer]:
+          - generic [ref=e122]: Collapse
+      - main [ref=e123]:
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - generic [ref=e127]:
+              - combobox [ref=e128] [cursor=pointer]: Niruthi
+              - textbox [aria-hidden]: 71b3d997-15dd-423d-b732-28189fda27cb
+              - group [aria-hidden]
+            - generic [ref=e130]:
+              - combobox [ref=e131] [cursor=pointer]: Andhra Pradesh
+              - textbox [aria-hidden]: "15"
+              - group [aria-hidden]
+            - generic [ref=e133]:
+              - combobox [expanded] [ref=e134] [cursor=pointer]: Select District
+              - textbox [aria-hidden]
+              - group [aria-hidden]
+            - generic [ref=e136]:
+              - combobox [ref=e137] [cursor=pointer]: Select Crop
+              - textbox [aria-hidden]
+              - group [aria-hidden]
+            - generic [ref=e138]:
+              - generic: From Date
+              - group [ref=e699]:
+                - generic [ref=e140]:
+                  - generic [ref=e141]:
+                    - spinbutton [ref=e700]: DD
+                    - text: "-"
+                  - generic [ref=e143]:
+                    - spinbutton [ref=e701]: MM
+                    - text: "-"
+                  - spinbutton [ref=e702]: YYYY
+                - button [ref=e703] [cursor=pointer]
+                - group [aria-hidden]:
+                  - generic: From Date
+                - textbox [aria-hidden] [ref=e151]
+            - generic [ref=e152]:
+              - generic: To Date
+              - group [ref=e704]:
+                - generic [ref=e154]:
+                  - generic [ref=e155]:
+                    - spinbutton [ref=e705]: DD
+                    - text: "-"
+                  - generic [ref=e157]:
+                    - spinbutton [ref=e706]: MM
+                    - text: "-"
+                  - spinbutton [ref=e707]: YYYY
+                - button [ref=e708] [cursor=pointer]
+                - group [aria-hidden]:
+                  - generic: To Date
+                - textbox [aria-hidden] [ref=e165]
+            - button [ref=e709] [cursor=pointer]: Reset
+          - heading [level=3] [ref=e710]: High-Level KPI’s
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - generic [ref=e169]: Clients
+              - generic [ref=e170]: "1"
+            - generic [ref=e171]:
+              - generic [ref=e172]: Projects
+              - generic [ref=e173]: "2"
+            - generic [ref=e174]:
+              - generic [ref=e175]: Crops
+              - generic [ref=e176]: "12"
+            - generic [ref=e177]:
+              - generic [ref=e178]: Farmers
+              - generic [ref=e179]: "8"
+            - generic [ref=e180]:
+              - generic [ref=e181]: Farms
+              - generic [ref=e182]: "31"
+            - generic [ref=e183]:
+              - generic [ref=e184]: Active / Inactive Farmers
+              - generic [ref=e185]: 8/0
+            - generic [ref=e186]:
+              - generic [ref=e187]: Feedback Received
+              - generic [ref=e188]: "0"
+          - generic [ref=e189]:
+            - heading [level=3] [ref=e711]: Action Center
+            - generic [ref=e191]:
+              - generic [ref=e192]:
+                - generic [ref=e197]: Pending Approvals
+                - generic [ref=e198]: "00"
+              - generic [ref=e199]:
+                - generic [ref=e203]: Device Unlock Requests
+                - generic [ref=e204]: "00"
+              - generic [ref=e205]:
+                - generic [ref=e209]: Inactive Farmers (>30d)
+                - generic [ref=e210]: "08"
+              - generic [ref=e211]:
+                - generic [ref=e215]: Observations to Review
+                - generic [ref=e216]: "32"
+              - generic [ref=e217]:
+                - generic [ref=e222]: Missing Pruning / Sowing Dates
+                - generic [ref=e223]: 11 / 6
+              - generic [ref=e224]:
+                - generic [ref=e228]: Notifications Sent
+                - generic [ref=e229]: "547"
+          - generic [ref=e230]:
+            - generic [ref=e231]:
+              - heading [level=4] [ref=e712]: Farmer Profile Completion
+              - generic [ref=e233]:
+                - generic [ref=e234]: 62.5%
+                - generic [ref=e239]:
+                  - generic [ref=e241]:
+                    - generic [ref=e242]: "Total Farmer Profiles : 8"
+                    - generic [ref=e243]: 100%
+                  - generic [ref=e247]:
+                    - generic [ref=e248]: "Basic Details : 2"
+                    - generic [ref=e249]: 25%
+                  - generic [ref=e253]:
+                    - generic [ref=e254]: "Farmers with Active Farms : 8"
+                    - generic [ref=e255]: 100%
+                  - generic [ref=e258]: "Avg. Farms per Farmer : 3.88"
+            - generic [ref=e263]:
+              - generic [ref=e264]:
+                - heading [level=4] [ref=e713]: Notifications Sent
+                - generic [ref=e266]: October 2026
+              - img [ref=e271]:
+                - generic [ref=e273]:
+                  - generic [ref=e274]: "26"
+                  - generic [ref=e276]: "28"
+                  - generic [ref=e278]: "30"
+                  - generic [ref=e280]: "01"
+                  - generic [ref=e282]: "03"
+                  - generic [ref=e284]: "05"
+                  - generic [ref=e286]: "07"
+                  - generic [ref=e288]: "09"
+                  - generic [ref=e290]: "11"
+                  - generic [ref=e292]: "13"
+                  - generic [ref=e294]: "15"
+                  - generic [ref=e296]: "17"
+                  - generic [ref=e298]: "19"
+                  - generic [ref=e300]: "21"
+                  - generic [ref=e302]: "23"
+                - generic [ref=e305]:
+                  - generic [ref=e306]: "0"
+                  - generic [ref=e634]: "6"
+                  - generic [ref=e636]: "12"
+                  - generic [ref=e638]: "18"
+                  - generic [ref=e640]: "24"
+                  - generic [ref=e642]: "30"
+          - generic [ref=e318]:
+            - generic [ref=e319]:
+              - heading [level=4] [ref=e714]: Approvals Status
+              - generic [ref=e321]:
+                - generic [ref=e322]: Total
+                - generic [ref=e324]: Approved
+                - generic [ref=e326]: Pending
+            - img [ref=e331]:
+              - generic [ref=e332]: "30"
+              - generic [ref=e337]:
+                - generic [ref=e338]: "0"
+                - generic [ref=e340]: "2"
+                - generic [ref=e342]: "4"
+                - generic [ref=e344]: "6"
+                - generic [ref=e346]: "8"
+                - generic [ref=e348]: "10"
+  - generic [aria-hidden] [ref=e360]: "24"
+  - listbox [ref=e717]:
+    - option "Select District" [active] [selected] [ref=e718] [cursor=pointer]
+    - option "Ananthapur" [ref=e719] [cursor=pointer]
+    - option "Chittoor" [ref=e720] [cursor=pointer]
+    - option "East Godavari" [ref=e721] [cursor=pointer]
+    - option "Guntur" [ref=e722] [cursor=pointer]
+    - option "Krishna" [ref=e723] [cursor=pointer]
+    - option "Kurnool" [ref=e724] [cursor=pointer]
+    - option "Potti Sriramulu Nellore" [ref=e725] [cursor=pointer]
+    - option "Prakasam" [ref=e726] [cursor=pointer]
+    - option "Srikakulam" [ref=e727] [cursor=pointer]
+    - option "Vishakhapatnam" [ref=e728] [cursor=pointer]
+    - option "Vizianagaram" [ref=e729] [cursor=pointer]
+    - option "West Godavari" [ref=e730] [cursor=pointer]
+    - option "Y S R Kadapa" [ref=e731] [cursor=pointer]

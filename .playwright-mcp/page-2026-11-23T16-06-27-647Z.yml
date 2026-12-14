@@ -1,0 +1,85 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - region "Notifications Alt+T":
+      - alert [ref=e763] [cursor=pointer]:
+        - text: Client created successfully!
+        - button "close" [ref=e767]
+        - progressbar "notification timer" [ref=e772]
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - img "InfestSnapNavbarLogo" [ref=e773]
+        - heading "Client Management" [level=1] [ref=e774]
+        - generic [ref=e27]:
+          - button "Toggle user menu" [ref=e775] [cursor=pointer]
+          - button "Niruthi Super User" [ref=e776] [cursor=pointer]
+          - button "Toggle user menu" [ref=e777] [cursor=pointer]
+      - generic [ref=e31]:
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - link [ref=e778] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e37]:
+                - img "Dashboard" [ref=e779]
+                - paragraph [ref=e40]: Dashboard
+            - link [ref=e780] [cursor=pointer]:
+              - /url: /manage-clients
+              - generic [ref=e43]:
+                - img "Clients" [ref=e781]
+                - paragraph [ref=e46]: Clients
+            - link [ref=e782] [cursor=pointer]:
+              - /url: /manage-projects
+              - generic [ref=e49]:
+                - img "Projects" [ref=e783]
+                - paragraph [ref=e52]: Projects
+            - generic [ref=e54] [cursor=pointer]:
+              - img "Users" [ref=e784]
+              - paragraph [ref=e57]: Users
+            - generic [ref=e59] [cursor=pointer]:
+              - img "Farms" [ref=e785]
+              - paragraph [ref=e62]: Farms
+            - generic [ref=e64] [cursor=pointer]:
+              - img "Map View" [ref=e786]
+              - paragraph [ref=e67]: Map View
+            - link [ref=e787] [cursor=pointer]:
+              - /url: /crops
+              - generic [ref=e70]:
+                - img "Crops" [ref=e788]
+                - paragraph [ref=e73]: Crops
+            - link [ref=e789] [cursor=pointer]:
+              - /url: /infestation
+              - generic [ref=e76]:
+                - img "Infestations" [ref=e790]
+                - paragraph [ref=e79]: Infestations
+            - generic [ref=e81] [cursor=pointer]:
+              - img "Master Data" [ref=e791]
+              - paragraph [ref=e84]: Master Data
+            - link [ref=e792] [cursor=pointer]:
+              - /url: /configurations
+              - generic [ref=e87]:
+                - img "Configuration" [ref=e793]
+                - paragraph [ref=e90]: Configuration
+          - button "Collapse sidebar" [ref=e794] [cursor=pointer]:
+            - generic [ref=e95]: Collapse
+        - main [ref=e96]:
+          - generic [ref=e335]:
+            - generic [ref=e337]:
+              - textbox "Search by Name or Phone" [ref=e795]: qa-no-such-client-000
+              - button "Add" [active] [ref=e796] [cursor=pointer]
+            - generic [ref=e344]:
+              - generic [ref=e666]: No data found
+              - generic [ref=e503]:
+                - navigation "pagination navigation" [ref=e797]:
+                  - list [ref=e508]:
+                    - listitem [ref=e509]:
+                      - button "Go to previous page" [disabled]
+                    - listitem [ref=e510]:
+                      - button "page 1" [ref=e798] [cursor=pointer]: "1"
+                    - listitem [ref=e512]:
+                      - button "Go to next page" [disabled]
+                - generic [ref=e513]:
+                  - generic [ref=e514]: "Rows per page:"
+                  - generic [ref=e516]:
+                    - combobox "Rows per page" [ref=e799] [cursor=pointer]: "10"
+                    - textbox [aria-hidden]: "10"
+                    - group [aria-hidden]
+  - generic [aria-hidden] [ref=e333]: "2"

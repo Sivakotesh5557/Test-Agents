@@ -1,0 +1,300 @@
+- generic [ref=e1]:
+  - generic [ref=e49]:
+    - generic [ref=e50]:
+      - heading [level=1] [ref=e1501]: Crops
+      - generic [ref=e54]:
+        - button [ref=e1502] [cursor=pointer]
+        - button [ref=e1503] [cursor=pointer]: Niruthi Super User
+        - button [ref=e1504] [cursor=pointer]
+    - generic [ref=e58]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - link [ref=e1505] [cursor=pointer]:
+            - /url: /
+            - paragraph [ref=e67]: Dashboard
+          - link [ref=e1507] [cursor=pointer]:
+            - /url: /manage-clients
+            - paragraph [ref=e73]: Clients
+          - link [ref=e1509] [cursor=pointer]:
+            - /url: /manage-projects
+            - paragraph [ref=e79]: Projects
+          - paragraph [ref=e84] [cursor=pointer]: Users
+          - paragraph [ref=e89] [cursor=pointer]: Farms
+          - paragraph [ref=e94] [cursor=pointer]: Map View
+          - link [ref=e1514] [cursor=pointer]:
+            - /url: /crops
+            - paragraph [ref=e100]: Crops
+          - link [ref=e1516] [cursor=pointer]:
+            - /url: /infestation
+            - paragraph [ref=e106]: Infestations
+          - paragraph [ref=e111] [cursor=pointer]: Master Data
+          - link [ref=e1519] [cursor=pointer]:
+            - /url: /configurations
+            - paragraph [ref=e117]: Configuration
+        - button [ref=e1521] [cursor=pointer]:
+          - generic [ref=e122]: Collapse
+      - main [ref=e123]:
+        - generic [ref=e1143]:
+          - generic [ref=e1145]:
+            - textbox [ref=e1522]:
+              - /placeholder: Search by Crop Name or Keyword...
+            - button [ref=e1523] [cursor=pointer]: Add
+          - generic [ref=e1152]:
+            - table [ref=e1154]:
+              - rowgroup [ref=e1155]:
+                - row [ref=e1524]:
+                  - columnheader [ref=e1525]: S.No.
+                  - columnheader [ref=e1526]: Crop Name
+                  - columnheader [ref=e1527]: Key Word
+                  - columnheader [ref=e1528]: Crop Varieties
+                  - columnheader [ref=e1529]: Crop Stages
+                  - columnheader [ref=e1530]: Practice Calendar
+                  - columnheader [ref=e1531]: Seasons
+                  - columnheader [ref=e1532]: Status
+                  - columnheader [ref=e1533]: Is Sown
+                  - columnheader [ref=e1534]: Has Double Pruning
+                  - columnheader [ref=e1535]: Actions
+              - rowgroup [ref=e1168]:
+                - row [ref=e1536]:
+                  - cell [ref=e1537]: "1"
+                  - cell [ref=e1538]: Apple
+                  - cell [ref=e1539]: apple
+                  - cell [ref=e1540]: "0"
+                  - cell [ref=e1541]: "0"
+                  - cell [ref=e1542]: "0"
+                  - cell [ref=e1543]: "-"
+                  - cell [ref=e1544]:
+                    - paragraph [ref=e1180]: Active
+                  - cell [ref=e1545]: "No"
+                  - cell [ref=e1546]: "No"
+                  - cell [ref=e1547]:
+                    - generic [ref=e1184]:
+                      - button [ref=e1548] [cursor=pointer]
+                      - button [ref=e1551] [cursor=pointer]
+                      - button [ref=e1191] [cursor=pointer]
+                      - button [ref=e1555] [cursor=pointer]
+                      - button [ref=e1557] [cursor=pointer]
+                - row [ref=e1558]:
+                  - cell [ref=e1559]: "2"
+                  - cell [ref=e1560]: Black gram
+                  - cell [ref=e1561]: black-gram
+                  - cell [ref=e1562]: "0"
+                  - cell [ref=e1563]: "0"
+                  - cell [ref=e1564]: "0"
+                  - cell [ref=e1565]: "-"
+                  - cell [ref=e1566]:
+                    - paragraph [ref=e1211]: Active
+                  - cell [ref=e1567]: "Yes"
+                  - cell [ref=e1568]: "No"
+                  - cell [ref=e1569]:
+                    - generic [ref=e1215]:
+                      - button [ref=e1570] [cursor=pointer]
+                      - button [ref=e1573] [cursor=pointer]
+                      - button [ref=e1222] [cursor=pointer]
+                      - button [ref=e1577] [cursor=pointer]
+                      - button [ref=e1579] [cursor=pointer]
+                - row [ref=e1580]:
+                  - cell [ref=e1581]: "3"
+                  - cell [ref=e1582]: Chick Pea
+                  - cell [ref=e1583]: chick-pea
+                  - cell [ref=e1584]: "0"
+                  - cell [ref=e1585]: "0"
+                  - cell [ref=e1586]: "0"
+                  - cell [ref=e1587]: "-"
+                  - cell [ref=e1588]:
+                    - paragraph [ref=e1242]: Active
+                  - cell [ref=e1589]: "Yes"
+                  - cell [ref=e1590]: "No"
+                  - cell [ref=e1591]:
+                    - generic [ref=e1246]:
+                      - button [ref=e1592] [cursor=pointer]
+                      - button [ref=e1595] [cursor=pointer]
+                      - button [ref=e1253] [cursor=pointer]
+                      - button [ref=e1599] [cursor=pointer]
+                      - button [ref=e1601] [cursor=pointer]
+                - row [ref=e1602]:
+                  - cell [ref=e1603]: "4"
+                  - cell [ref=e1604]: Chilli
+                  - cell [ref=e1605]: chilli
+                  - cell [ref=e1606]: "0"
+                  - cell [ref=e1607]: "0"
+                  - cell [ref=e1608]: "0"
+                  - cell [ref=e1609]: "-"
+                  - cell [ref=e1610]:
+                    - paragraph [ref=e1273]: Active
+                  - cell [ref=e1611]: "Yes"
+                  - cell [ref=e1612]: "No"
+                  - cell [ref=e1613]:
+                    - generic [ref=e1277]:
+                      - button [ref=e1614] [cursor=pointer]
+                      - button [ref=e1617] [cursor=pointer]
+                      - button [ref=e1284] [cursor=pointer]
+                      - button [ref=e1621] [cursor=pointer]
+                      - button [ref=e1623] [cursor=pointer]
+                - row [ref=e1624]:
+                  - cell [ref=e1625]: "5"
+                  - cell [ref=e1626]: Cotton
+                  - cell [ref=e1627]: cotton
+                  - cell [ref=e1628]: "0"
+                  - cell [ref=e1629]: "0"
+                  - cell [ref=e1630]: "0"
+                  - cell [ref=e1631]: "-"
+                  - cell [ref=e1632]:
+                    - paragraph [ref=e1304]: Active
+                  - cell [ref=e1633]: "Yes"
+                  - cell [ref=e1634]: "No"
+                  - cell [ref=e1635]:
+                    - generic [ref=e1308]:
+                      - button [ref=e1636] [cursor=pointer]
+                      - button [ref=e1639] [cursor=pointer]
+                      - button [ref=e1315] [cursor=pointer]
+                      - button [ref=e1643] [cursor=pointer]
+                      - button [ref=e1645] [cursor=pointer]
+                - row [ref=e1646]:
+                  - cell [ref=e1647]: "6"
+                  - cell [ref=e1648]: Grape
+                  - cell [ref=e1649]: grape
+                  - cell [ref=e1650]: "14"
+                  - cell [ref=e1651]: "20"
+                  - cell [ref=e1652]: "365"
+                  - cell [ref=e1653]: "-"
+                  - cell [ref=e1654]:
+                    - paragraph [ref=e1335]: Active
+                  - cell [ref=e1655]: "No"
+                  - cell [ref=e1656]: "Yes"
+                  - cell [ref=e1657]:
+                    - generic [ref=e1339]:
+                      - button [ref=e1658] [cursor=pointer]
+                      - button [ref=e1661] [cursor=pointer]
+                      - button [ref=e1346] [cursor=pointer]
+                      - button [ref=e1665] [cursor=pointer]
+                      - button [ref=e1667] [cursor=pointer]
+                - row [ref=e1668]:
+                  - cell [ref=e1669]: "7"
+                  - cell [ref=e1670]: Green gram
+                  - cell [ref=e1671]: green-gram
+                  - cell [ref=e1672]: "0"
+                  - cell [ref=e1673]: "0"
+                  - cell [ref=e1674]: "0"
+                  - cell [ref=e1675]: "-"
+                  - cell [ref=e1676]:
+                    - paragraph [ref=e1366]: Active
+                  - cell [ref=e1677]: "Yes"
+                  - cell [ref=e1678]: "No"
+                  - cell [ref=e1679]:
+                    - generic [ref=e1370]:
+                      - button [ref=e1680] [cursor=pointer]
+                      - button [ref=e1683] [cursor=pointer]
+                      - button [ref=e1377] [cursor=pointer]
+                      - button [ref=e1687] [cursor=pointer]
+                      - button [ref=e1689] [cursor=pointer]
+                - row [ref=e1690]:
+                  - cell [ref=e1691]: "8"
+                  - cell [ref=e1692]: Groundnut
+                  - cell [ref=e1693]: groundnut
+                  - cell [ref=e1694]: "0"
+                  - cell [ref=e1695]: "0"
+                  - cell [ref=e1696]: "0"
+                  - cell [ref=e1697]: "-"
+                  - cell [ref=e1698]:
+                    - paragraph [ref=e1397]: Active
+                  - cell [ref=e1699]: "Yes"
+                  - cell [ref=e1700]: "No"
+                  - cell [ref=e1701]:
+                    - generic [ref=e1401]:
+                      - button [ref=e1702] [cursor=pointer]
+                      - button [ref=e1705] [cursor=pointer]
+                      - button [ref=e1408] [cursor=pointer]
+                      - button [ref=e1709] [cursor=pointer]
+                      - button [ref=e1711] [cursor=pointer]
+                - row [ref=e1712]:
+                  - cell [ref=e1713]: "9"
+                  - cell [ref=e1714]: Maize
+                  - cell [ref=e1715]: maize
+                  - cell [ref=e1716]: "2"
+                  - cell [ref=e1717]: "7"
+                  - cell [ref=e1718]: "120"
+                  - cell [ref=e1719]: "-"
+                  - cell [ref=e1720]:
+                    - paragraph [ref=e1428]: Active
+                  - cell [ref=e1721]: "Yes"
+                  - cell [ref=e1722]: "No"
+                  - cell [ref=e1723]:
+                    - generic [ref=e1432]:
+                      - button [ref=e1724] [cursor=pointer]
+                      - button [ref=e1727] [cursor=pointer]
+                      - button [ref=e1439] [cursor=pointer]
+                      - button [ref=e1731] [cursor=pointer]
+                      - button [ref=e1733] [cursor=pointer]
+                - row [ref=e1734]:
+                  - cell [ref=e1735]: "10"
+                  - cell [ref=e1736]: Mustard
+                  - cell [ref=e1737]: mustard
+                  - cell [ref=e1738]: "0"
+                  - cell [ref=e1739]: "0"
+                  - cell [ref=e1740]: "0"
+                  - cell [ref=e1741]: "-"
+                  - cell [ref=e1742]:
+                    - paragraph [ref=e1459]: Active
+                  - cell [ref=e1743]: "Yes"
+                  - cell [ref=e1744]: "No"
+                  - cell [ref=e1745]:
+                    - generic [ref=e1463]:
+                      - button [ref=e1746] [cursor=pointer]
+                      - button [ref=e1749] [cursor=pointer]
+                      - button [ref=e1470] [cursor=pointer]
+                      - button [ref=e1753] [cursor=pointer]
+                      - button [ref=e1755] [cursor=pointer]
+            - generic [ref=e1480]:
+              - generic [ref=e1481]: Showing 1-10 entries of 15
+              - navigation [ref=e1756]:
+                - list [ref=e1485]:
+                  - listitem [ref=e1486]:
+                    - button [disabled]
+                  - listitem [ref=e1487]:
+                    - button [ref=e1757] [cursor=pointer]: "1"
+                  - listitem [ref=e1489]:
+                    - button [ref=e1758] [cursor=pointer]: "2"
+                  - listitem [ref=e1491]:
+                    - button [ref=e1759] [cursor=pointer]
+              - generic [ref=e1495]:
+                - generic [ref=e1496]: "Rows per page:"
+                - generic [ref=e1498]:
+                  - combobox [ref=e1760] [cursor=pointer]: "10"
+                  - textbox [aria-hidden]: "10"
+                  - group [aria-hidden]
+  - generic [aria-hidden] [ref=e361]: "2"
+  - generic [active] [ref=e1762]:
+    - heading "Add New Crop" [level=2] [ref=e1764]
+    - generic [ref=e1765]:
+      - generic [ref=e1766]:
+        - generic [ref=e1767]: Crop Name*
+        - textbox "Enter crop name" [ref=e1768]
+      - generic [ref=e1769]:
+        - generic [ref=e1770]: Status
+        - generic [ref=e1771]:
+          - checkbox [checked] [ref=e1772]
+          - generic [ref=e1773]: Active
+      - generic [ref=e1774]:
+        - generic [ref=e1775]: Seasons*
+        - generic [ref=e1776]:
+          - generic [ref=e1777]:
+            - checkbox "Kharif" [ref=e1778]
+            - text: Kharif
+          - generic [ref=e1779]:
+            - checkbox "Rabi" [ref=e1780]
+            - text: Rabi
+          - generic [ref=e1781]:
+            - checkbox "Zaid" [ref=e1782]
+            - text: Zaid
+        - paragraph [ref=e1783]: Select seasons in which this crop is cultivated
+      - generic [ref=e1784]:
+        - generic [ref=e1785]:
+          - switch [ref=e1788] [cursor=pointer]
+          - generic [ref=e1791]: Is Sown
+        - generic [ref=e1792]:
+          - switch [ref=e1795] [cursor=pointer]
+          - generic [ref=e1798]: Has Double Pruning
+    - generic [ref=e1799]:
+      - button "Cancel" [ref=e1800] [cursor=pointer]
+      - button "Add" [ref=e1801] [cursor=pointer]

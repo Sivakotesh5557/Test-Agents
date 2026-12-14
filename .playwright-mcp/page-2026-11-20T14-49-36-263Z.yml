@@ -1,0 +1,348 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - region "Notifications Alt+T"
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - img "InfestSnapNavbarLogo" [ref=e1101]
+        - heading "Crops" [level=1] [ref=e1139]
+        - generic [ref=e54]:
+          - button "Toggle user menu" [ref=e1103] [cursor=pointer]
+          - button "Niruthi Super User" [ref=e1104] [cursor=pointer]
+          - button "Toggle user menu" [ref=e1105] [cursor=pointer]
+      - generic [ref=e58]:
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - link [ref=e1106] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e64]:
+                - img "Dashboard" [ref=e1107]
+                - paragraph [ref=e67]: Dashboard
+            - link [ref=e1108] [cursor=pointer]:
+              - /url: /manage-clients
+              - generic [ref=e70]:
+                - img "Clients" [ref=e1109]
+                - paragraph [ref=e73]: Clients
+            - link [ref=e1110] [cursor=pointer]:
+              - /url: /manage-projects
+              - generic [ref=e76]:
+                - img "Projects" [ref=e1111]
+                - paragraph [ref=e79]: Projects
+            - generic [ref=e81] [cursor=pointer]:
+              - img "Users" [ref=e1112]
+              - paragraph [ref=e84]: Users
+            - generic [ref=e86] [cursor=pointer]:
+              - img "Farms" [ref=e1113]
+              - paragraph [ref=e89]: Farms
+            - generic [ref=e91] [cursor=pointer]:
+              - img "Map View" [ref=e1114]
+              - paragraph [ref=e94]: Map View
+            - link [active] [ref=e1115] [cursor=pointer]:
+              - /url: /crops
+              - generic [ref=e97]:
+                - img "Crops" [ref=e1116]
+                - paragraph [ref=e100]: Crops
+            - link [ref=e1117] [cursor=pointer]:
+              - /url: /infestation
+              - generic [ref=e103]:
+                - img "Infestations" [ref=e1118]
+                - paragraph [ref=e106]: Infestations
+            - generic [ref=e108] [cursor=pointer]:
+              - img "Master Data" [ref=e1119]
+              - paragraph [ref=e111]: Master Data
+            - link [ref=e1120] [cursor=pointer]:
+              - /url: /configurations
+              - generic [ref=e114]:
+                - img "Configuration" [ref=e1121]
+                - paragraph [ref=e117]: Configuration
+          - button "Collapse sidebar" [ref=e1122] [cursor=pointer]:
+            - generic [ref=e122]: Collapse
+        - main [ref=e123]:
+          - generic [ref=e1143]:
+            - generic [ref=e1145]:
+              - textbox "Search by Crop Name or Keyword..." [ref=e1150]
+              - button "Add" [ref=e1151] [cursor=pointer]
+            - generic [ref=e1152]:
+              - table [ref=e1154]:
+                - rowgroup [ref=e1155]:
+                  - row [ref=e1156]:
+                    - columnheader "S.No." [ref=e1157]
+                    - columnheader "Crop Name" [ref=e1158]
+                    - columnheader "Key Word" [ref=e1159]
+                    - columnheader "Crop Varieties" [ref=e1160]
+                    - columnheader "Crop Stages" [ref=e1161]
+                    - columnheader "Practice Calendar" [ref=e1162]
+                    - columnheader "Seasons" [ref=e1163]
+                    - columnheader "Status" [ref=e1164]
+                    - columnheader "Is Sown" [ref=e1165]
+                    - columnheader "Has Double Pruning" [ref=e1166]
+                    - columnheader "Actions" [ref=e1167]
+                - rowgroup [ref=e1168]:
+                  - row [ref=e1169]:
+                    - cell "1" [ref=e1170]
+                    - cell "Apple" [ref=e1171]
+                    - cell "apple" [ref=e1172]
+                    - cell "0" [ref=e1173]
+                    - cell "0" [ref=e1174]
+                    - cell "0" [ref=e1175]
+                    - cell "-" [ref=e1176]
+                    - cell [ref=e1177]:
+                      - paragraph [ref=e1180]: Active
+                    - cell "No" [ref=e1181]
+                    - cell "No" [ref=e1182]
+                    - cell [ref=e1183]:
+                      - generic [ref=e1184]:
+                        - button "Edit crop" [ref=e1185] [cursor=pointer]:
+                          - img "Edit" [ref=e1186]
+                        - generic "Crop varieties" [ref=e1187]:
+                          - button [ref=e1188] [cursor=pointer]:
+                            - img "Crop Variety" [ref=e1189]
+                        - generic "Practice calendar" [ref=e1190]:
+                          - button [ref=e1191] [cursor=pointer]
+                        - generic "Crop stages" [ref=e1194]:
+                          - button [ref=e1195] [cursor=pointer]:
+                            - img "Crop Stage" [ref=e1196]
+                        - button "Deactivate" [ref=e1197] [cursor=pointer]
+                  - row [ref=e1200]:
+                    - cell "2" [ref=e1201]
+                    - cell "Black gram" [ref=e1202]
+                    - cell "black-gram" [ref=e1203]
+                    - cell "0" [ref=e1204]
+                    - cell "0" [ref=e1205]
+                    - cell "0" [ref=e1206]
+                    - cell "-" [ref=e1207]
+                    - cell [ref=e1208]:
+                      - paragraph [ref=e1211]: Active
+                    - cell "Yes" [ref=e1212]
+                    - cell "No" [ref=e1213]
+                    - cell [ref=e1214]:
+                      - generic [ref=e1215]:
+                        - button "Edit crop" [ref=e1216] [cursor=pointer]:
+                          - img "Edit" [ref=e1217]
+                        - generic "Crop varieties" [ref=e1218]:
+                          - button [ref=e1219] [cursor=pointer]:
+                            - img "Crop Variety" [ref=e1220]
+                        - generic "Practice calendar" [ref=e1221]:
+                          - button [ref=e1222] [cursor=pointer]
+                        - generic "Crop stages" [ref=e1225]:
+                          - button [ref=e1226] [cursor=pointer]:
+                            - img "Crop Stage" [ref=e1227]
+                        - button "Deactivate" [ref=e1228] [cursor=pointer]
+                  - row [ref=e1231]:
+                    - cell "3" [ref=e1232]
+                    - cell "Chick Pea" [ref=e1233]
+                    - cell "chick-pea" [ref=e1234]
+                    - cell "0" [ref=e1235]
+                    - cell "0" [ref=e1236]
+                    - cell "0" [ref=e1237]
+                    - cell "-" [ref=e1238]
+                    - cell [ref=e1239]:
+                      - paragraph [ref=e1242]: Active
+                    - cell "Yes" [ref=e1243]
+                    - cell "No" [ref=e1244]
+                    - cell [ref=e1245]:
+                      - generic [ref=e1246]:
+                        - button "Edit crop" [ref=e1247] [cursor=pointer]:
+                          - img "Edit" [ref=e1248]
+                        - generic "Crop varieties" [ref=e1249]:
+                          - button [ref=e1250] [cursor=pointer]:
+                            - img "Crop Variety" [ref=e1251]
+                        - generic "Practice calendar" [ref=e1252]:
+                          - button [ref=e1253] [cursor=pointer]
+                        - generic "Crop stages" [ref=e1256]:
+                          - button [ref=e1257] [cursor=pointer]:
+                            - img "Crop Stage" [ref=e1258]
+                        - button "Deactivate" [ref=e1259] [cursor=pointer]
+                  - row [ref=e1262]:
+                    - cell "4" [ref=e1263]
+                    - cell "Chilli" [ref=e1264]
+                    - cell "chilli" [ref=e1265]
+                    - cell "0" [ref=e1266]
+                    - cell "0" [ref=e1267]
+                    - cell "0" [ref=e1268]
+                    - cell "-" [ref=e1269]
+                    - cell [ref=e1270]:
+                      - paragraph [ref=e1273]: Active
+                    - cell "Yes" [ref=e1274]
+                    - cell "No" [ref=e1275]
+                    - cell [ref=e1276]:
+                      - generic [ref=e1277]:
+                        - button "Edit crop" [ref=e1278] [cursor=pointer]:
+                          - img "Edit" [ref=e1279]
+                        - generic "Crop varieties" [ref=e1280]:
+                          - button [ref=e1281] [cursor=pointer]:
+                            - img "Crop Variety" [ref=e1282]
+                        - generic "Practice calendar" [ref=e1283]:
+                          - button [ref=e1284] [cursor=pointer]
+                        - generic "Crop stages" [ref=e1287]:
+                          - button [ref=e1288] [cursor=pointer]:
+                            - img "Crop Stage" [ref=e1289]
+                        - button "Deactivate" [ref=e1290] [cursor=pointer]
+                  - row [ref=e1293]:
+                    - cell "5" [ref=e1294]
+                    - cell "Cotton" [ref=e1295]
+                    - cell "cotton" [ref=e1296]
+                    - cell "0" [ref=e1297]
+                    - cell "0" [ref=e1298]
+                    - cell "0" [ref=e1299]
+                    - cell "-" [ref=e1300]
+                    - cell [ref=e1301]:
+                      - paragraph [ref=e1304]: Active
+                    - cell "Yes" [ref=e1305]
+                    - cell "No" [ref=e1306]
+                    - cell [ref=e1307]:
+                      - generic [ref=e1308]:
+                        - button "Edit crop" [ref=e1309] [cursor=pointer]:
+                          - img "Edit" [ref=e1310]
+                        - generic "Crop varieties" [ref=e1311]:
+                          - button [ref=e1312] [cursor=pointer]:
+                            - img "Crop Variety" [ref=e1313]
+                        - generic "Practice calendar" [ref=e1314]:
+                          - button [ref=e1315] [cursor=pointer]
+                        - generic "Crop stages" [ref=e1318]:
+                          - button [ref=e1319] [cursor=pointer]:
+                            - img "Crop Stage" [ref=e1320]
+                        - button "Deactivate" [ref=e1321] [cursor=pointer]
+                  - row [ref=e1324]:
+                    - cell "6" [ref=e1325]
+                    - cell "Grape" [ref=e1326]
+                    - cell "grape" [ref=e1327]
+                    - cell "14" [ref=e1328]
+                    - cell "20" [ref=e1329]
+                    - cell "365" [ref=e1330]
+                    - cell "-" [ref=e1331]
+                    - cell [ref=e1332]:
+                      - paragraph [ref=e1335]: Active
+                    - cell "No" [ref=e1336]
+                    - cell "Yes" [ref=e1337]
+                    - cell [ref=e1338]:
+                      - generic [ref=e1339]:
+                        - button "Edit crop" [ref=e1340] [cursor=pointer]:
+                          - img "Edit" [ref=e1341]
+                        - generic "Crop varieties" [ref=e1342]:
+                          - button [ref=e1343] [cursor=pointer]:
+                            - img "Crop Variety" [ref=e1344]
+                        - generic "Practice calendar" [ref=e1345]:
+                          - button [ref=e1346] [cursor=pointer]
+                        - generic "Crop stages" [ref=e1349]:
+                          - button [ref=e1350] [cursor=pointer]:
+                            - img "Crop Stage" [ref=e1351]
+                        - button "Deactivate" [ref=e1352] [cursor=pointer]
+                  - row [ref=e1355]:
+                    - cell "7" [ref=e1356]
+                    - cell "Green gram" [ref=e1357]
+                    - cell "green-gram" [ref=e1358]
+                    - cell "0" [ref=e1359]
+                    - cell "0" [ref=e1360]
+                    - cell "0" [ref=e1361]
+                    - cell "-" [ref=e1362]
+                    - cell [ref=e1363]:
+                      - paragraph [ref=e1366]: Active
+                    - cell "Yes" [ref=e1367]
+                    - cell "No" [ref=e1368]
+                    - cell [ref=e1369]:
+                      - generic [ref=e1370]:
+                        - button "Edit crop" [ref=e1371] [cursor=pointer]:
+                          - img "Edit" [ref=e1372]
+                        - generic "Crop varieties" [ref=e1373]:
+                          - button [ref=e1374] [cursor=pointer]:
+                            - img "Crop Variety" [ref=e1375]
+                        - generic "Practice calendar" [ref=e1376]:
+                          - button [ref=e1377] [cursor=pointer]
+                        - generic "Crop stages" [ref=e1380]:
+                          - button [ref=e1381] [cursor=pointer]:
+                            - img "Crop Stage" [ref=e1382]
+                        - button "Deactivate" [ref=e1383] [cursor=pointer]
+                  - row [ref=e1386]:
+                    - cell "8" [ref=e1387]
+                    - cell "Groundnut" [ref=e1388]
+                    - cell "groundnut" [ref=e1389]
+                    - cell "0" [ref=e1390]
+                    - cell "0" [ref=e1391]
+                    - cell "0" [ref=e1392]
+                    - cell "-" [ref=e1393]
+                    - cell [ref=e1394]:
+                      - paragraph [ref=e1397]: Active
+                    - cell "Yes" [ref=e1398]
+                    - cell "No" [ref=e1399]
+                    - cell [ref=e1400]:
+                      - generic [ref=e1401]:
+                        - button "Edit crop" [ref=e1402] [cursor=pointer]:
+                          - img "Edit" [ref=e1403]
+                        - generic "Crop varieties" [ref=e1404]:
+                          - button [ref=e1405] [cursor=pointer]:
+                            - img "Crop Variety" [ref=e1406]
+                        - generic "Practice calendar" [ref=e1407]:
+                          - button [ref=e1408] [cursor=pointer]
+                        - generic "Crop stages" [ref=e1411]:
+                          - button [ref=e1412] [cursor=pointer]:
+                            - img "Crop Stage" [ref=e1413]
+                        - button "Deactivate" [ref=e1414] [cursor=pointer]
+                  - row [ref=e1417]:
+                    - cell "9" [ref=e1418]
+                    - cell "Maize" [ref=e1419]
+                    - cell "maize" [ref=e1420]
+                    - cell "2" [ref=e1421]
+                    - cell "7" [ref=e1422]
+                    - cell "120" [ref=e1423]
+                    - cell "-" [ref=e1424]
+                    - cell [ref=e1425]:
+                      - paragraph [ref=e1428]: Active
+                    - cell "Yes" [ref=e1429]
+                    - cell "No" [ref=e1430]
+                    - cell [ref=e1431]:
+                      - generic [ref=e1432]:
+                        - button "Edit crop" [ref=e1433] [cursor=pointer]:
+                          - img "Edit" [ref=e1434]
+                        - generic "Crop varieties" [ref=e1435]:
+                          - button [ref=e1436] [cursor=pointer]:
+                            - img "Crop Variety" [ref=e1437]
+                        - generic "Practice calendar" [ref=e1438]:
+                          - button [ref=e1439] [cursor=pointer]
+                        - generic "Crop stages" [ref=e1442]:
+                          - button [ref=e1443] [cursor=pointer]:
+                            - img "Crop Stage" [ref=e1444]
+                        - button "Deactivate" [ref=e1445] [cursor=pointer]
+                  - row [ref=e1448]:
+                    - cell "10" [ref=e1449]
+                    - cell "Mustard" [ref=e1450]
+                    - cell "mustard" [ref=e1451]
+                    - cell "0" [ref=e1452]
+                    - cell "0" [ref=e1453]
+                    - cell "0" [ref=e1454]
+                    - cell "-" [ref=e1455]
+                    - cell [ref=e1456]:
+                      - paragraph [ref=e1459]: Active
+                    - cell "Yes" [ref=e1460]
+                    - cell "No" [ref=e1461]
+                    - cell [ref=e1462]:
+                      - generic [ref=e1463]:
+                        - button "Edit crop" [ref=e1464] [cursor=pointer]:
+                          - img "Edit" [ref=e1465]
+                        - generic "Crop varieties" [ref=e1466]:
+                          - button [ref=e1467] [cursor=pointer]:
+                            - img "Crop Variety" [ref=e1468]
+                        - generic "Practice calendar" [ref=e1469]:
+                          - button [ref=e1470] [cursor=pointer]
+                        - generic "Crop stages" [ref=e1473]:
+                          - button [ref=e1474] [cursor=pointer]:
+                            - img "Crop Stage" [ref=e1475]
+                        - button "Deactivate" [ref=e1476] [cursor=pointer]
+              - generic [ref=e1480]:
+                - generic [ref=e1481]: Showing 1-10 entries of 15
+                - navigation "pagination navigation" [ref=e1484]:
+                  - list [ref=e1485]:
+                    - listitem [ref=e1486]:
+                      - button "Go to previous page" [disabled]
+                    - listitem [ref=e1487]:
+                      - button "page 1" [ref=e1488] [cursor=pointer]: "1"
+                    - listitem [ref=e1489]:
+                      - button "Go to page 2" [ref=e1490] [cursor=pointer]: "2"
+                    - listitem [ref=e1491]:
+                      - button "Go to next page" [ref=e1492] [cursor=pointer]
+                - generic [ref=e1495]:
+                  - generic [ref=e1496]: "Rows per page:"
+                  - generic [ref=e1498]:
+                    - combobox "Rows per page" [ref=e1499] [cursor=pointer]: "10"
+                    - textbox [aria-hidden]: "10"
+                    - group [aria-hidden]
+  - generic [aria-hidden] [ref=e361]: "2"

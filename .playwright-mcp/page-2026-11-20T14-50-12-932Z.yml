@@ -1,0 +1,212 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - region "Notifications Alt+T"
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - img "InfestSnapNavbarLogo" [ref=e1802]
+        - heading "Dashboard" [level=1] [ref=e2909]
+        - generic [ref=e54]:
+          - button "Toggle user menu" [ref=e1804] [cursor=pointer]
+          - button "Niruthi Super User" [ref=e1805] [cursor=pointer]
+          - button "Toggle user menu" [ref=e1806] [cursor=pointer]
+      - generic [ref=e58]:
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - link [active] [ref=e1807] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e64]:
+                - img "Dashboard" [ref=e1808]
+                - paragraph [ref=e67]: Dashboard
+            - link [ref=e1809] [cursor=pointer]:
+              - /url: /manage-clients
+              - generic [ref=e70]:
+                - img "Clients" [ref=e1810]
+                - paragraph [ref=e73]: Clients
+            - link [ref=e1811] [cursor=pointer]:
+              - /url: /manage-projects
+              - generic [ref=e76]:
+                - img "Projects" [ref=e1812]
+                - paragraph [ref=e79]: Projects
+            - generic [ref=e81] [cursor=pointer]:
+              - img "Users" [ref=e1813]
+              - paragraph [ref=e84]: Users
+            - generic [ref=e86] [cursor=pointer]:
+              - img "Farms" [ref=e1814]
+              - paragraph [ref=e89]: Farms
+            - generic [ref=e91] [cursor=pointer]:
+              - img "Map View" [ref=e1815]
+              - paragraph [ref=e94]: Map View
+            - link [ref=e1816] [cursor=pointer]:
+              - /url: /crops
+              - generic [ref=e97]:
+                - img "Crops" [ref=e1817]
+                - paragraph [ref=e100]: Crops
+            - link [ref=e1818] [cursor=pointer]:
+              - /url: /infestation
+              - generic [ref=e103]:
+                - img "Infestations" [ref=e1819]
+                - paragraph [ref=e106]: Infestations
+            - generic [ref=e108] [cursor=pointer]:
+              - img "Master Data" [ref=e1820]
+              - paragraph [ref=e111]: Master Data
+            - link [ref=e1821] [cursor=pointer]:
+              - /url: /configurations
+              - generic [ref=e114]:
+                - img "Configuration" [ref=e1822]
+                - paragraph [ref=e117]: Configuration
+          - button "Collapse sidebar" [ref=e1823] [cursor=pointer]:
+            - generic [ref=e122]: Collapse
+        - main [ref=e123]:
+          - generic [ref=e2910]:
+            - generic [ref=e2911]:
+              - generic [ref=e2913]:
+                - combobox [ref=e2914] [cursor=pointer]: Select Client
+                - textbox [aria-hidden]
+                - group [aria-hidden]
+              - generic [ref=e2916]:
+                - combobox [ref=e2917] [cursor=pointer]: Select State
+                - textbox [aria-hidden]
+                - group [aria-hidden]
+              - generic [ref=e2919]:
+                - combobox [disabled] [ref=e2920]: Select District
+                - textbox [disabled] [aria-hidden]
+                - group [aria-hidden]
+              - generic [ref=e2922]:
+                - combobox [ref=e2923] [cursor=pointer]: Select Crop
+                - textbox [aria-hidden]
+                - group [aria-hidden]
+              - generic [ref=e2924]:
+                - generic: From Date
+                - group "From Date" [ref=e2925]:
+                  - generic [ref=e2926]:
+                    - generic [ref=e2927]:
+                      - spinbutton "Day" [ref=e2928]: DD
+                      - text: "-"
+                    - generic [ref=e2929]:
+                      - spinbutton "Month" [ref=e2930]: MM
+                      - text: "-"
+                    - spinbutton "Year" [ref=e2932]: YYYY
+                  - button "Choose date" [ref=e2934] [cursor=pointer]
+                  - group [aria-hidden]:
+                    - generic: From Date
+                  - textbox [aria-hidden] [ref=e2937]
+              - generic [ref=e2938]:
+                - generic: To Date
+                - group "To Date" [ref=e2939]:
+                  - generic [ref=e2940]:
+                    - generic [ref=e2941]:
+                      - spinbutton "Day" [ref=e2942]: DD
+                      - text: "-"
+                    - generic [ref=e2943]:
+                      - spinbutton "Month" [ref=e2944]: MM
+                      - text: "-"
+                    - spinbutton "Year" [ref=e2946]: YYYY
+                  - button "Choose date" [ref=e2948] [cursor=pointer]
+                  - group [aria-hidden]:
+                    - generic: To Date
+                  - textbox [aria-hidden] [ref=e2951]
+              - button "Reset" [disabled]
+            - heading "High-Level KPI’s" [level=3] [ref=e2952]
+            - generic [ref=e2953]:
+              - generic [ref=e2954]:
+                - generic [ref=e2955]: Clients
+                - generic [ref=e2956]: "5"
+              - generic [ref=e2957]:
+                - generic [ref=e2958]: Projects
+                - generic [ref=e2959]: "7"
+              - generic [ref=e2960]:
+                - generic [ref=e2961]: Crops
+                - generic [ref=e2962]: "15"
+              - generic [ref=e2963]:
+                - generic [ref=e2964]: Farmers
+                - generic [ref=e2965]: "151"
+              - generic [ref=e2966]:
+                - generic [ref=e2967]: Farms
+                - generic [ref=e2968]: "220"
+              - generic [ref=e2969]:
+                - generic [ref=e2970]: Active / Inactive Farmers
+                - generic [ref=e2971]: 151/0
+              - generic [ref=e2972]:
+                - generic [ref=e2973]: Feedback Received
+                - generic [ref=e2974]: "1"
+            - generic [ref=e2975]:
+              - heading "Action Center" [level=3] [ref=e2976]
+              - generic [ref=e2977]:
+                - generic [ref=e2978]:
+                  - generic [ref=e2983]: Pending Approvals
+                  - generic [ref=e2984]: "12"
+                - generic [ref=e2985]:
+                  - generic [ref=e2989]: Device Unlock Requests
+                  - generic [ref=e2990]: "02"
+                - generic [ref=e2991]:
+                  - generic [ref=e2995]: Inactive Farmers (>30d)
+                  - generic [ref=e2996]: "151"
+                - generic [ref=e2997]:
+                  - generic [ref=e3001]: Observations to Review
+                  - generic [ref=e3002]: "116"
+                - generic [ref=e3003]:
+                  - generic [ref=e3008]: Missing Pruning / Sowing Dates
+                  - generic [ref=e3009]: 16 / 10
+                - generic [ref=e3010]:
+                  - generic [ref=e3014]: Notifications Sent
+                  - generic [ref=e3015]: "2422"
+            - generic [ref=e3016]:
+              - generic [ref=e3017]:
+                - heading "Farmer Profile Completion" [level=4] [ref=e3018]
+                - generic [ref=e3019]:
+                  - generic [ref=e3020]: 49.34%
+                  - generic [ref=e3025]:
+                    - generic [ref=e3027]:
+                      - generic [ref=e3028]: "Total Farmer Profiles : 151"
+                      - generic [ref=e3029]: 100%
+                    - generic [ref=e3033]:
+                      - generic [ref=e3034]: "Basic Details : 11"
+                      - generic [ref=e3035]: 7.28%
+                    - generic [ref=e3039]:
+                      - generic [ref=e3040]: "Farmers with Active Farms : 138"
+                      - generic [ref=e3041]: 91.39%
+                    - generic [ref=e3044]: "Avg. Farms per Farmer : 1.46"
+              - generic [ref=e3049]:
+                - generic [ref=e3050]:
+                  - heading "Notifications Sent" [level=4] [ref=e3051]
+                  - generic [ref=e3052]: October 2026
+                - img [ref=e3057]:
+                  - generic [ref=e3059]:
+                    - generic [ref=e3060]: "23"
+                    - generic [ref=e3062]: "25"
+                    - generic [ref=e3064]: "27"
+                    - generic [ref=e3066]: "29"
+                    - generic [ref=e3068]: "31"
+                    - generic [ref=e3070]: "02"
+                    - generic [ref=e3072]: "04"
+                    - generic [ref=e3074]: "06"
+                    - generic [ref=e3076]: "08"
+                    - generic [ref=e3078]: "10"
+                    - generic [ref=e3080]: "12"
+                    - generic [ref=e3082]: "14"
+                    - generic [ref=e3084]: "16"
+                    - generic [ref=e3086]: "18"
+                    - generic [ref=e3088]: "20"
+                  - generic [ref=e3091]:
+                    - generic [ref=e3092]: "0"
+                    - generic [ref=e3094]: "25"
+                    - generic [ref=e3096]: "50"
+                    - generic [ref=e3098]: "75"
+                    - generic [ref=e3100]: "120"
+            - generic [ref=e3104]:
+              - generic [ref=e3105]:
+                - heading "Approvals Status" [level=4] [ref=e3106]
+                - generic [ref=e3107]:
+                  - generic [ref=e3108]: Total
+                  - generic [ref=e3110]: Approved
+                  - generic [ref=e3112]: Pending
+              - img [ref=e3117]:
+                - generic [ref=e3118]: "30"
+                - generic [ref=e3123]:
+                  - generic [ref=e3124]: "0"
+                  - generic [ref=e3126]: "2"
+                  - generic [ref=e3128]: "4"
+                  - generic [ref=e3130]: "6"
+                  - generic [ref=e3132]: "8"
+                  - generic [ref=e3134]: "10"
+  - generic [aria-hidden] [ref=e361]: "2"

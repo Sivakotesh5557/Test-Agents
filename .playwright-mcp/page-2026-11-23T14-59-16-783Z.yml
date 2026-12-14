@@ -1,0 +1,29 @@
+- generic [ref=e2]:
+  - region "Notifications Alt+T"
+  - main [ref=e5]:
+    - generic [ref=e12]:
+      - generic [ref=e14]:
+        - img "Logo" [ref=e15]
+        - generic [ref=e16]:
+          - generic [ref=e17]:
+            - generic [ref=e18]: Email
+            - generic [ref=e19]:
+              - img "email-icon" [ref=e21]
+              - textbox "Email" [invalid] [ref=e22]:
+                - /placeholder: example@mail.com
+              - group [aria-hidden]:
+                - generic: Email
+            - paragraph [ref=e23]: Required Email-address
+          - generic [ref=e24]:
+            - generic [ref=e25]: Password
+            - generic [ref=e26]:
+              - img "password-icon" [ref=e28]
+              - textbox "Password" [invalid] [ref=e29]
+              - generic "Show password" [ref=e31]:
+                - button "Show password" [ref=e32] [cursor=pointer]
+              - group [aria-hidden]:
+                - generic: Password
+            - paragraph [ref=e35]: Required password
+          - paragraph [ref=e36] [cursor=pointer]: Forgot Password?
+          - button "Login" [active] [ref=e37] [cursor=pointer]
+      - img "Sign In Illustration" [ref=e39]

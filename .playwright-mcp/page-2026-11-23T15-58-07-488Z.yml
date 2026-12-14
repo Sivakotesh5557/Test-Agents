@@ -1,0 +1,194 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - region "Notifications Alt+T"
+    - generic [ref=f1e2273]:
+      - generic [ref=f1e2274]:
+        - img "InfestSnapNavbarLogo" [ref=f1e2276]
+        - heading "Client Management" [level=1] [ref=f1e3582]
+        - generic [ref=f1e2278]:
+          - button "Toggle user menu" [ref=f1e2279] [cursor=pointer]
+          - button "Niruthi Super User" [ref=f1e2280] [cursor=pointer]
+          - button "Toggle user menu" [ref=f1e2281] [cursor=pointer]
+      - generic [ref=f1e2282]:
+        - generic [ref=f1e2284]:
+          - generic [ref=f1e2285]:
+            - link [ref=f1e2287] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f1e2288]:
+                - img "Dashboard" [ref=f1e2290]
+                - paragraph [ref=f1e2291]: Dashboard
+            - link [active] [ref=f1e2293] [cursor=pointer]:
+              - /url: /manage-clients
+              - generic [ref=f1e2294]:
+                - img "Clients" [ref=f1e2296]
+                - paragraph [ref=f1e2297]: Clients
+            - link [ref=f1e2299] [cursor=pointer]:
+              - /url: /manage-projects
+              - generic [ref=f1e2300]:
+                - img "Projects" [ref=f1e2302]
+                - paragraph [ref=f1e2303]: Projects
+            - generic [ref=f1e2305] [cursor=pointer]:
+              - img "Users" [ref=f1e2307]
+              - paragraph [ref=f1e2308]: Users
+            - generic [ref=f1e2310] [cursor=pointer]:
+              - img "Farms" [ref=f1e2312]
+              - paragraph [ref=f1e2313]: Farms
+            - generic [ref=f1e2315] [cursor=pointer]:
+              - img "Map View" [ref=f1e2317]
+              - paragraph [ref=f1e2318]: Map View
+            - link [ref=f1e2320] [cursor=pointer]:
+              - /url: /crops
+              - generic [ref=f1e2321]:
+                - img "Crops" [ref=f1e2323]
+                - paragraph [ref=f1e2324]: Crops
+            - link [ref=f1e2326] [cursor=pointer]:
+              - /url: /infestation
+              - generic [ref=f1e2327]:
+                - img "Infestations" [ref=f1e2329]
+                - paragraph [ref=f1e2330]: Infestations
+            - generic [ref=f1e2332] [cursor=pointer]:
+              - img "Master Data" [ref=f1e2334]
+              - paragraph [ref=f1e2335]: Master Data
+            - link [ref=f1e2337] [cursor=pointer]:
+              - /url: /configurations
+              - generic [ref=f1e2338]:
+                - img "Configuration" [ref=f1e2340]
+                - paragraph [ref=f1e2341]: Configuration
+          - button "Collapse sidebar" [ref=f1e2342] [cursor=pointer]:
+            - generic [ref=f1e2346]: Collapse
+        - main [ref=f1e2347]:
+          - generic [ref=f1e3583]:
+            - generic [ref=f1e3585]:
+              - textbox "Search by Name or Phone" [ref=f1e3590]
+              - button "Add" [ref=f1e3591] [cursor=pointer]
+            - generic [ref=f1e3592]:
+              - table [ref=f1e3594]:
+                - rowgroup [ref=f1e3595]:
+                  - row [ref=f1e3596]:
+                    - columnheader "S.No." [ref=f1e3597]
+                    - columnheader "Name" [ref=f1e3598]
+                    - columnheader "Status" [ref=f1e3599]
+                    - columnheader "Actions" [ref=f1e3600]
+                    - columnheader "Client Id" [ref=f1e3601]
+                    - columnheader "Logo" [ref=f1e3602]
+                    - columnheader "Email" [ref=f1e3603]
+                    - columnheader "Phone" [ref=f1e3604]
+                - rowgroup [ref=f1e3605]:
+                  - row [ref=f1e3606]:
+                    - cell "1" [ref=f1e3607]
+                    - cell "Bajaj" [ref=f1e3608]
+                    - cell [ref=f1e3609]:
+                      - paragraph [ref=f1e3612]: Inactive
+                    - cell [ref=f1e3613]:
+                      - generic [ref=f1e3614]:
+                        - button "Edit" [ref=f1e3615] [cursor=pointer]:
+                          - img "Edit" [ref=f1e3616]
+                        - button "Activate" [ref=f1e3617] [cursor=pointer]
+                    - cell "client_012" [ref=f1e3622]
+                    - cell "No Logo" [ref=f1e3623]
+                    - cell "bajajinfestteam@gmail.com" [ref=f1e3626]
+                    - cell "7878777878" [ref=f1e3627]
+                  - row [ref=f1e3628]:
+                    - cell "2" [ref=f1e3629]
+                    - cell "DRF" [ref=f1e3630]
+                    - cell [ref=f1e3631]:
+                      - paragraph [ref=f1e3634]: Active
+                    - cell [ref=f1e3635]:
+                      - generic [ref=f1e3636]:
+                        - button "Edit" [ref=f1e3637] [cursor=pointer]:
+                          - img "Edit" [ref=f1e3638]
+                        - button "Deactivate" [ref=f1e3639] [cursor=pointer]
+                    - cell "client_015" [ref=f1e3642]
+                    - cell [ref=f1e3643]:
+                      - img "Client Logo" [ref=f1e3645]
+                    - cell "info@drreddysfoundation.org" [ref=f1e3646]
+                    - cell "4023301085" [ref=f1e3647]
+                  - row [ref=f1e3648]:
+                    - cell "3" [ref=f1e3649]
+                    - cell "Growero" [ref=f1e3650]
+                    - cell [ref=f1e3651]:
+                      - paragraph [ref=f1e3654]: Inactive
+                    - cell [ref=f1e3655]:
+                      - generic [ref=f1e3656]:
+                        - button "Edit" [ref=f1e3657] [cursor=pointer]:
+                          - img "Edit" [ref=f1e3658]
+                        - button "Activate" [ref=f1e3659] [cursor=pointer]
+                    - cell "client_013" [ref=f1e3664]
+                    - cell "No Logo" [ref=f1e3665]
+                    - cell "grower0@gmail.com" [ref=f1e3668]
+                    - cell "6789757969" [ref=f1e3669]
+                  - row [ref=f1e3670]:
+                    - cell "4" [ref=f1e3671]
+                    - cell "Mitsui" [ref=f1e3672]
+                    - cell [ref=f1e3673]:
+                      - paragraph [ref=f1e3676]: Active
+                    - cell [ref=f1e3677]:
+                      - generic [ref=f1e3678]:
+                        - button "Edit" [ref=f1e3679] [cursor=pointer]:
+                          - img "Edit" [ref=f1e3680]
+                        - button "Deactivate" [ref=f1e3681] [cursor=pointer]
+                    - cell "client_014" [ref=f1e3684]
+                    - cell [ref=f1e3685]:
+                      - img "Client Logo" [ref=f1e3687]
+                    - cell "mitsui@mitsui.com" [ref=f1e3688]
+                    - cell "9876543210" [ref=f1e3689]
+                  - row [ref=f1e3690]:
+                    - cell "5" [ref=f1e3691]
+                    - cell "Niruthi" [ref=f1e3692]
+                    - cell [ref=f1e3693]:
+                      - paragraph [ref=f1e3696]: Active
+                    - cell [ref=f1e3697]:
+                      - generic [ref=f1e3698]:
+                        - button "Edit" [ref=f1e3699] [cursor=pointer]:
+                          - img "Edit" [ref=f1e3700]
+                        - button "Deactivate" [ref=f1e3701] [cursor=pointer]
+                    - cell "client_001" [ref=f1e3704]
+                    - cell [ref=f1e3705]:
+                      - img "Client Logo" [ref=f1e3707]
+                    - cell "farmer.ob.notification@niruthi.com" [ref=f1e3708]
+                    - cell "1234512345" [ref=f1e3709]
+                  - row [ref=f1e3710]:
+                    - cell "6" [ref=f1e3711]
+                    - cell "NSL" [ref=f1e3712]
+                    - cell [ref=f1e3713]:
+                      - paragraph [ref=f1e3716]: Active
+                    - cell [ref=f1e3717]:
+                      - generic [ref=f1e3718]:
+                        - button "Edit" [ref=f1e3719] [cursor=pointer]:
+                          - img "Edit" [ref=f1e3720]
+                        - button "Deactivate" [ref=f1e3721] [cursor=pointer]
+                    - cell "client_016" [ref=f1e3724]
+                    - cell "No Logo" [ref=f1e3725]
+                    - cell "client@nsl.com" [ref=f1e3728]
+                    - cell "9898989898" [ref=f1e3729]
+                  - row [ref=f1e3730]:
+                    - cell "7" [ref=f1e3731]
+                    - cell "Test" [ref=f1e3732]
+                    - cell [ref=f1e3733]:
+                      - paragraph [ref=f1e3736]: Active
+                    - cell [ref=f1e3737]:
+                      - generic [ref=f1e3738]:
+                        - button "Edit" [ref=f1e3739] [cursor=pointer]:
+                          - img "Edit" [ref=f1e3740]
+                        - button "Deactivate" [ref=f1e3741] [cursor=pointer]
+                    - cell "client_017" [ref=f1e3744]
+                    - cell "No Logo" [ref=f1e3745]
+                    - cell "test@niruthi.com" [ref=f1e3748]
+                    - cell "8973549874" [ref=f1e3749]
+              - generic [ref=f1e3751]:
+                - generic [ref=f1e3752]: Showing 1-7 entries of 7
+                - navigation "pagination navigation" [ref=f1e3755]:
+                  - list [ref=f1e3756]:
+                    - listitem [ref=f1e3757]:
+                      - button "Go to previous page" [disabled]
+                    - listitem [ref=f1e3758]:
+                      - button "page 1" [ref=f1e3759] [cursor=pointer]: "1"
+                    - listitem [ref=f1e3760]:
+                      - button "Go to next page" [disabled]
+                - generic [ref=f1e3761]:
+                  - generic [ref=f1e3762]: "Rows per page:"
+                  - generic [ref=f1e3764]:
+                    - combobox "Rows per page" [ref=f1e3765] [cursor=pointer]: "10"
+                    - textbox [aria-hidden]: "10"
+                    - group [aria-hidden]
+  - generic [aria-hidden] [ref=f1e360]: "2"

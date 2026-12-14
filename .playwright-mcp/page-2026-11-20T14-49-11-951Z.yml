@@ -1,0 +1,196 @@
+- generic [ref=e1]:
+  - generic [ref=e49]:
+    - generic [ref=e50]:
+      - heading [level=1] [ref=e547]: Client Management
+      - generic [ref=e54]:
+        - button [ref=e548] [cursor=pointer]
+        - button [ref=e549] [cursor=pointer]: Niruthi Super User
+        - button [ref=e550] [cursor=pointer]
+    - generic [ref=e58]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - link [ref=e551] [cursor=pointer]:
+            - /url: /
+            - paragraph [ref=e67]: Dashboard
+          - link [ref=e553] [cursor=pointer]:
+            - /url: /manage-clients
+            - paragraph [ref=e73]: Clients
+          - link [ref=e555] [cursor=pointer]:
+            - /url: /manage-projects
+            - paragraph [ref=e79]: Projects
+          - paragraph [ref=e84] [cursor=pointer]: Users
+          - paragraph [ref=e89] [cursor=pointer]: Farms
+          - paragraph [ref=e94] [cursor=pointer]: Map View
+          - link [ref=e560] [cursor=pointer]:
+            - /url: /crops
+            - paragraph [ref=e100]: Crops
+          - link [ref=e562] [cursor=pointer]:
+            - /url: /infestation
+            - paragraph [ref=e106]: Infestations
+          - paragraph [ref=e111] [cursor=pointer]: Master Data
+          - link [ref=e565] [cursor=pointer]:
+            - /url: /configurations
+            - paragraph [ref=e117]: Configuration
+        - button [ref=e567] [cursor=pointer]:
+          - generic [ref=e122]: Collapse
+      - main [ref=e123]:
+        - generic [ref=e363]:
+          - generic [ref=e365]:
+            - textbox [ref=e568]:
+              - /placeholder: Search by Name or Phone
+            - button [ref=e569] [cursor=pointer]: Add
+          - generic [ref=e372]:
+            - table [ref=e374]:
+              - rowgroup [ref=e375]:
+                - row [ref=e570]:
+                  - columnheader [ref=e571]: S.No.
+                  - columnheader [ref=e572]: Name
+                  - columnheader [ref=e573]: Status
+                  - columnheader [ref=e574]: Actions
+                  - columnheader [ref=e575]: Client Id
+                  - columnheader [ref=e576]: Logo
+                  - columnheader [ref=e577]: Email
+                  - columnheader [ref=e578]: Phone
+              - rowgroup [ref=e385]:
+                - row [ref=e579]:
+                  - cell [ref=e580]: "1"
+                  - cell [ref=e581]: Bajaj
+                  - cell [ref=e582]:
+                    - paragraph [ref=e392]: Inactive
+                  - cell [ref=e583]:
+                    - generic [ref=e394]:
+                      - button [ref=e584] [cursor=pointer]
+                      - button [ref=e586] [cursor=pointer]
+                  - cell [ref=e587]: client_012
+                  - cell [ref=e588]:
+                    - generic [ref=e404]: No Logo
+                  - cell [ref=e589]: bajajinfestteam@gmail.com
+                  - cell [ref=e590]: "7878777878"
+                - row [ref=e591]:
+                  - cell [ref=e592]: "2"
+                  - cell [ref=e593]: DRF
+                  - cell [ref=e594]:
+                    - paragraph [ref=e414]: Active
+                  - cell [ref=e595]:
+                    - generic [ref=e416]:
+                      - button [ref=e596] [cursor=pointer]
+                      - button [ref=e598] [cursor=pointer]
+                  - cell [ref=e599]: client_015
+                  - cell [ref=e600]
+                  - cell [ref=e602]: info@drreddysfoundation.org
+                  - cell [ref=e603]: "4023301085"
+                - row [ref=e604]:
+                  - cell [ref=e605]: "3"
+                  - cell [ref=e606]: Growero
+                  - cell [ref=e607]:
+                    - paragraph [ref=e434]: Inactive
+                  - cell [ref=e608]:
+                    - generic [ref=e436]:
+                      - button [ref=e609] [cursor=pointer]
+                      - button [ref=e611] [cursor=pointer]
+                  - cell [ref=e612]: client_013
+                  - cell [ref=e613]:
+                    - generic [ref=e446]: No Logo
+                  - cell [ref=e614]: grower0@gmail.com
+                  - cell [ref=e615]: "6789757969"
+                - row [ref=e616]:
+                  - cell [ref=e617]: "4"
+                  - cell [ref=e618]: Mitsui
+                  - cell [ref=e619]:
+                    - paragraph [ref=e456]: Active
+                  - cell [ref=e620]:
+                    - generic [ref=e458]:
+                      - button [ref=e621] [cursor=pointer]
+                      - button [ref=e623] [cursor=pointer]
+                  - cell [ref=e624]: client_014
+                  - cell [ref=e625]
+                  - cell [ref=e627]: mitsui@mitsui.com
+                  - cell [ref=e628]: "9876543210"
+                - row [ref=e629]:
+                  - cell [ref=e630]: "5"
+                  - cell [ref=e631]: Niruthi
+                  - cell [ref=e632]:
+                    - paragraph [ref=e476]: Active
+                  - cell [ref=e633]:
+                    - generic [ref=e478]:
+                      - button [ref=e634] [cursor=pointer]
+                      - button [ref=e636] [cursor=pointer]
+                  - cell [ref=e637]: client_001
+                  - cell [ref=e638]
+                  - cell [ref=e640]: farmer.ob.notification@niruthi.com
+                  - cell [ref=e641]: "1234512345"
+                - row [ref=e642]:
+                  - cell [ref=e643]: "6"
+                  - cell [ref=e644]: NSL
+                  - cell [ref=e645]:
+                    - paragraph [ref=e496]: Active
+                  - cell [ref=e646]:
+                    - generic [ref=e498]:
+                      - button [ref=e647] [cursor=pointer]
+                      - button [ref=e649] [cursor=pointer]
+                  - cell [ref=e650]: client_016
+                  - cell [ref=e651]:
+                    - generic [ref=e506]: No Logo
+                  - cell [ref=e652]: client@nsl.com
+                  - cell [ref=e653]: "9898989898"
+                - row [ref=e654]:
+                  - cell [ref=e655]: "7"
+                  - cell [ref=e656]: Test
+                  - cell [ref=e657]:
+                    - paragraph [ref=e516]: Active
+                  - cell [ref=e658]:
+                    - generic [ref=e518]:
+                      - button [ref=e659] [cursor=pointer]
+                      - button [ref=e661] [cursor=pointer]
+                  - cell [ref=e662]: client_017
+                  - cell [ref=e663]:
+                    - generic [ref=e526]: No Logo
+                  - cell [ref=e664]: test@niruthi.com
+                  - cell [ref=e665]: "8973549874"
+            - generic [ref=e531]:
+              - generic [ref=e532]: Showing 1-7 entries of 7
+              - navigation [ref=e666]:
+                - list [ref=e536]:
+                  - listitem [ref=e537]:
+                    - button [disabled]
+                  - listitem [ref=e538]:
+                    - button [ref=e667] [cursor=pointer]: "1"
+                  - listitem [ref=e540]:
+                    - button [disabled]
+              - generic [ref=e541]:
+                - generic [ref=e542]: "Rows per page:"
+                - generic [ref=e544]:
+                  - combobox [ref=e668] [cursor=pointer]: "10"
+                  - textbox [aria-hidden]: "10"
+                  - group [aria-hidden]
+  - generic [aria-hidden] [ref=e361]: "2"
+  - dialog "Add New Client close" [active] [ref=e671]:
+    - heading "Add New Client close" [level=2] [ref=e672]:
+      - generic [ref=e673]:
+        - generic [ref=e674]: Add New Client
+        - button "close" [ref=e675] [cursor=pointer]
+    - generic [ref=e679]:
+      - generic [ref=e680]:
+        - generic [ref=e681]: Client Name*
+        - textbox "Enter client name" [ref=e682]
+      - generic [ref=e683]:
+        - generic [ref=e684]: Client Email*
+        - textbox "Enter email address" [ref=e685]
+      - generic [ref=e686]:
+        - generic [ref=e687]: Contact Number*
+        - textbox "Enter 10-digit phone number" [ref=e688]
+      - generic [ref=e689]:
+        - generic [ref=e690]: Client Logo
+        - button "Choose File" [ref=e691]
+      - generic [ref=e692]:
+        - generic [ref=e693]: Status
+        - radiogroup [ref=e694]:
+          - generic [ref=e695] [cursor=pointer]:
+            - radio "Active" [checked] [ref=e697]
+            - generic [ref=e703]: Active
+          - generic [ref=e704] [cursor=pointer]:
+            - radio "Inactive" [ref=e706]
+            - generic [ref=e710]: Inactive
+    - generic [ref=e711]:
+      - button "Cancel" [ref=e712] [cursor=pointer]
+      - button "Create Client" [ref=e713] [cursor=pointer]

@@ -1,0 +1,32 @@
+- generic [ref=f1e2]:
+  - region "Notifications Alt+T":
+    - alert [ref=f1e12] [cursor=pointer]:
+      - text: User not found!
+      - button "close" [ref=f1e16]
+      - progressbar "notification timer" [ref=f1e21]
+  - main [ref=f1e5]:
+    - generic [ref=f1e23]:
+      - generic [ref=f1e25]:
+        - img "Logo" [ref=f1e26]
+        - generic [ref=f1e27]:
+          - generic [ref=f1e28]:
+            - generic [ref=f1e29]: Email
+            - generic [ref=f1e30]:
+              - img "email-icon" [ref=f1e32]
+              - textbox "Email" [ref=f1e33]:
+                - /placeholder: example@mail.com
+                - text: invalid-user@example.com
+              - group [aria-hidden]:
+                - generic: Email
+          - generic [ref=f1e34]:
+            - generic [ref=f1e35]: Password
+            - generic [ref=f1e36]:
+              - img "password-icon" [ref=f1e38]
+              - textbox "Password" [ref=f1e39]: incorrect-password
+              - generic "Show password" [ref=f1e41]:
+                - button "Show password" [ref=f1e42] [cursor=pointer]
+              - group [aria-hidden]:
+                - generic: Password
+          - paragraph [ref=f1e45] [cursor=pointer]: Forgot Password?
+          - button "Login" [ref=f1e46] [cursor=pointer]
+      - img "Sign In Illustration" [ref=f1e48]
